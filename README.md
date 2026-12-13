@@ -66,8 +66,7 @@ question) and for wording, rejected if it changes any number. `POST /admin/llm {
 
 | | |
 |---|---|
-| `docs/reading-note.md` | written before any code: the conflicts in the brief and how each is resolved |
-| `docs/design-note.md` | the design in two pages: where the truth lives, holds, likelihood, the model's role |
+| `Probelm_Analysis_And_Design.md` | the problem analysis and design, stage by stage |
 | `docs/api.md` | every interface and the bundle schema |
 | `docs/run-log.md` | 23 scenarios, generated |
 | `standins/` | mailbox, ERP, production, customer feed (FastAPI + SQLite each) |
