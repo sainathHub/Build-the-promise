@@ -66,6 +66,22 @@ def send_offer(hold_id: str, actor: str, role: str, reason: str) -> dict:
     return {"hold_id": hold_id, "status": "OFFERED", "decision_id": did, "quotation": q, "valid_until": valid_iso, "notification_id": nid}
 
 
+def _still_feasible(h: dict) -> None:
+    """An offer is only as good as the capacity behind it. If the factory has changed since it was sent
+    (a line went down, the queue slipped into the held days), accepting it would promise time that is
+    no longer there: refuse, and say which days were lost."""
+    from engine.plan import snapshot as snapmod
+    from engine.plan.model import FactoryModel
+    from engine.watch.impact import _offers_at_risk
+    now = clock.now()
+    m = FactoryModel(snapmod.take(h["factory_id"]), now)
+    held = holdmod.active_holds(db.conn(), h["factory_id"], now.isoformat(timespec="seconds"))
+    lost = next((o for o in _offers_at_risk(m, held) if o["hold_id"] == h["id"]), None)
+    if lost:
+        raise Conflict(f"the capacity behind this offer is no longer there ({', '.join(lost['lost_capacity_on'])}): "
+                       "answer the enquiry again and send the new date before recording acceptance.")
+
+
 def accept(hold_id: str, actor: str, role: str, reason: str, customer_reference: str | None = None) -> dict:
     """Record the customer's acceptance. From here on it is a commitment."""
     decide.require(role, "RECORD_ACCEPTANCE")
@@ -78,6 +94,7 @@ def accept(hold_id: str, actor: str, role: str, reason: str, customer_reference:
         raise Conflict(f"hold {hold_id} is {h['status']}; only a sent offer can be accepted")
     if h["expires_at"] <= clock.now_iso():
         raise Conflict(f"the offer expired at {h['expires_at']}; its capacity has been released. Answer the enquiry again.")
+    _still_feasible(h)
     cl = clients(h["factory_id"])
     enq = enquiries.get(h["enquiry_id"])
     with db.tx() as c:
@@ -94,8 +111,7 @@ def accept(hold_id: str, actor: str, role: str, reason: str, customer_reference:
                                     "customer_po": customer_reference, "reserve": reserve, "source": "engine"}, key=hold_id)
     wos = []
     for i, op in enumerate(plan["operations"]):
-        wos.append(cl.production.create_work_order({"item_id": op["item_id"], "qty": plan["qty"] if op["item_id"] == h["item_id"] else
-                                                    sum(m["qty"] for m in plan["material"] if m.get("for") == op["item_id"]) or plan["qty"],
+        wos.append(cl.production.create_work_order({"item_id": op["item_id"], "qty": op["qty"],
                                                     "line_id": op["line_id"], "operation_seq": op["seq"], "segments": op["claims"],
                                                     "sales_order_id": so["id"], "source": "engine"}, key=f"{hold_id}:{i}"))
     item = next(i for i in cl.erp.items() if i["id"] == h["item_id"])

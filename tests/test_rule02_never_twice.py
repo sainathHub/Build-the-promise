@@ -66,3 +66,22 @@ def test_accepted_work_is_never_offered_again(stack):
     assert tot(after, "held") < tot(before, "held"), "the hold is converted ..."
     assert tot(after, "work_orders") > tot(before, "work_orders"), "... into work orders that keep the capacity"
     assert abs(tot(after, "free") - tot(before, "free")) < 1.0, "free capacity does not come back"
+
+
+def test_an_offer_overtaken_by_a_breakdown_cannot_be_accepted_until_answered_again(stack):
+    r = stack.post("/enquiries", {"factory_id": "FAC-A", "customer_id": "C008", "item_id": "FG-FLEX-48", "qty": 120,
+                                  "unit": "pcs", "requested_date": "2027-03-31"}, REP).json()
+    eid = r["enquiry_id"]
+    a = stack.post(f"/enquiries/{eid}/answer", {}, REP).json()
+    hid = a["hold"]["id"]
+    stack.post(f"/holds/{hid}/send-offer", {"reason": "customer asked"}, REP)
+    days = sorted({c["day"] for o in a["plan"]["operations"] for c in o["claims"]})
+    stack.h.post(stack.svc("production") + "/downtime", json={"line_id": "L2", "start": days[0] + "T00:00:00+05:30",
+                                                              "end": days[-1] + "T23:59:00+05:30", "reason": "breakdown"})
+    refused = stack.post(f"/holds/{hid}/accept", {"reason": "customer said yes"}, REP, ok=False)
+    assert refused.status_code == 409 and "no longer there" in refused.json()["detail"]
+    again = stack.post(f"/enquiries/{eid}/answer", {}, REP).json()
+    assert again["earliest_full_delivery"] > a["earliest_full_delivery"], "the new answer accounts for the lost days"
+    stack.post(f"/holds/{again['hold']['id']}/send-offer", {"reason": "new date"}, REP)
+    ok = stack.post(f"/holds/{again['hold']['id']}/accept", {"reason": "customer accepted the new date"}, REP).json()
+    assert ok["status"] == "CONVERTED"

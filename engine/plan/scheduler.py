@@ -85,6 +85,8 @@ def plan(m: FactoryModel, states: dict, ledger: MaterialLedger, item_id: str, qt
                     material.append(r | {"date": r["date"].isoformat(), "for": cid})
                     g_ready = max(g_ready, r["date"])
                 ops = schedule_ops(m, states, cid, make, g_ready)
+                for o in ops:
+                    o["qty"] = round(make, 2)
                 pre_ops += ops
                 done = date.fromisoformat(ops[-1]["finish"])
                 gates.append((m.cal.next_working_day(done, inclusive=False), f"making {round(make)} x {m.item_name(cid)} on {m.line_name(ops[-1]['line_id'])}", ops[-1]["line_id"]))
@@ -98,6 +100,8 @@ def plan(m: FactoryModel, states: dict, ledger: MaterialLedger, item_id: str, qt
                 gates.append((r["date"], f"{m.item_name(cid)} available from {r['date'].isoformat()}", None))
     start = max([m.today] + [g[0] for g in gates])
     fg_ops = schedule_ops(m, states, item_id, qty, start)
+    for o in fg_ops:
+        o["qty"] = round(qty, 2)
     finish = date.fromisoformat(fg_ops[-1]["finish"])
     first_start = date.fromisoformat(fg_ops[0]["start"])
     binding = None

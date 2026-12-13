@@ -87,7 +87,11 @@ def _basis(m: FactoryModel, plan: dict, res: dict) -> list[str]:
                         (f"{s['qty']:g} from {s['po_id']} (usable {s['usable_from']}{', overdue' if s.get('overdue') else ''})"
                          if s["type"] == "purchase_order" else f"{s['qty']:g} from a new purchase ({s['assumed_lead_days']} day lead time)")
                         for s in mt.get("sources", []))
-        out.append(f"{m.item_name(mt['item_id'])}: need {mt['qty']:g}, {src or 'n/a'}; usable from {mt['date']}.")
+        made = sum(o["qty"] for o in plan["operations"] if o["item_id"] == mt["item_id"] and o["seq"] == 1)
+        if made:
+            out.append(f"{m.item_name(mt['item_id'])}: need {mt['qty'] + made:g}: {src}, {made:g} made (below).")
+        else:
+            out.append(f"{m.item_name(mt['item_id'])}: need {mt['qty']:g}, {src or 'n/a'}; usable from {mt['date']}.")
     for op in plan["operations"]:
         days = f"{op['start']} to {op['finish']}" if op["start"] != op["finish"] else op["start"]
         alt = "; ".join(f"{m.line_name(a['line_id'])} would finish {a['finish'] or 'outside horizon'}" for a in op["alternatives"])
@@ -136,7 +140,10 @@ def _sensitivity(m, states, ledger, req, base_qty, plan, res, other_holds) -> li
     first_day = date.fromisoformat(last["claims"][0]["day"])
     st[last["line_id"]]["free"][first_day] = 0.0
     nd = _replan(m, st, ledger, item_id, base_qty)
-    out.append(f"If {m.line_name(last['line_id'])} loses {first_day.isoformat()}, delivery moves to {nd or 'outside the horizon'}.")
+    if nd == plan["delivery_date"]:
+        out.append(f"If {m.line_name(last['line_id'])} loses {first_day.isoformat()}, delivery is unchanged ({nd}): the work fits elsewhere.")
+    else:
+        out.append(f"If {m.line_name(last['line_id'])} loses {first_day.isoformat()}, delivery moves to {nd or 'outside the horizon'}.")
     # other open offers on the same lines lapsing
     lines = {o["line_id"] for o in plan["operations"]}
     rel = [h for h in other_holds if any(x["line_id"] in lines for x in h["capacity"])]
