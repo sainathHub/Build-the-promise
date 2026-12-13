@@ -200,7 +200,7 @@ def decide_impact(impact_id: str, proposal_id: str, actor: str, role: str, reaso
 
 # ---------------------------------------------------------------------------
 RELEVANT = {"production": {"DOWNTIME_ADDED", "WORK_ORDER_LATE", "WORK_ORDER_UPDATED", "WORK_ORDER_CREATED", "WORK_ORDER_COMPLETED", "OVERTIME_APPLIED"},
-            "erp": {"STOCK_MOVED", "SALES_ORDER_CREATED", "SALES_ORDER_UPDATED"}}
+            "erp": {"STOCK_MOVED", "SALES_ORDER_CREATED", "SALES_ORDER_UPDATED", "PURCHASE_ORDER_UPDATED"}}
 _locks: dict[str, threading.Lock] = {}
 
 

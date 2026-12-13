@@ -190,6 +190,23 @@ def update_sales_order(factory_id: str, order_id: str, patch: dict = Body(...)):
     return so
 
 
+@app.patch("/factories/{factory_id}/purchase-orders/{po_id}")
+def update_purchase_order(factory_id: str, po_id: str, patch: dict = Body(...)):
+    """A supplier changes a delivery: expected_date, qty or status. `occurred_at` is when the supplier said so."""
+    source, occurred = patch.pop("source", "external"), patch.pop("occurred_at", None)
+    with store.tx() as c:
+        po = store.get(factory_id, "purchase_orders", po_id, c)
+        if not po:
+            raise HTTPException(404, "purchase order not found")
+        allowed = {k: v for k, v in patch.items() if k in ("expected_date", "qty", "status")}
+        before = {k: po.get(k) for k in allowed}
+        po.update(allowed)
+        store.put(c, factory_id, "purchase_orders", po_id, po)
+        store.emit(c, factory_id, "PURCHASE_ORDER_UPDATED", {"id": po_id, "item_id": po.get("item_id"), "before": before, **allowed},
+                   occurred_at=occurred, source=source)
+    return po
+
+
 class StockMove(BaseModel):
     item_id: str
     qty_delta: float
