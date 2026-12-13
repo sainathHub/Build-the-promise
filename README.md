@@ -43,5 +43,6 @@ The file format is in `docs/api.md`. Examples are in `seed/`.
 ## Documents
 
 - `Probelm_Analysis_And_Design.md` — problem analysis and design
+- `docs/how-it-works.md` — the flow step by step, and how delays are calculated
 - `docs/run-log.md` — 23 example scenarios with their output
 - `docs/api.md` — interfaces and data format
