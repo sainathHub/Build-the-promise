@@ -1,0 +1,5400 @@
+{
+ "factory": {
+  "id": "FAC-B",
+  "name": "Valve Works (Factory B)",
+  "timezone": "Asia/Dubai",
+  "currency": "AED",
+  "email_domain": "factory-b.example",
+  "dispatch_calendar_id": "CAL-B",
+  "policies": {
+   "provisional_hold_minutes": 60,
+   "offer_hold_hours": 24,
+   "dispatch_lead_working_days": 2,
+   "at_risk_probability_threshold": 0.6,
+   "likelihood_prior_strength": 10,
+   "horizon_days": 120,
+   "material_usable_after_receipt_days": 0,
+   "pre_approved_rules": [
+    "AUTO_NOTIFY_UNDER_REVIEW"
+   ]
+  }
+ },
+ "erp": {
+  "customers": [
+   {
+    "id": "B01",
+    "name": "Dune Utilities",
+    "email_domains": [
+     "dune.example"
+    ],
+    "tier": "B",
+    "contact": "procurement@dune.example"
+   },
+   {
+    "id": "B02",
+    "name": "Oasis Desalination",
+    "email_domains": [
+     "oasis.example"
+    ],
+    "tier": "B",
+    "contact": "procurement@oasis.example"
+   },
+   {
+    "id": "B03",
+    "name": "Falcon Refinery Services",
+    "email_domains": [
+     "falcon.example"
+    ],
+    "tier": "B",
+    "contact": "procurement@falcon.example"
+   },
+   {
+    "id": "B04",
+    "name": "Pearl District Cooling",
+    "email_domains": [
+     "pearl.example"
+    ],
+    "tier": "B",
+    "contact": "procurement@pearl.example"
+   }
+  ],
+  "items": [
+   {
+    "id": "RB-BODY-S",
+    "name": "Valve body small",
+    "kind": "RAW",
+    "make_or_buy": "BUY",
+    "base_uom": "pcs",
+    "aliases": [],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": 10,
+    "family": null
+   },
+   {
+    "id": "RB-BODY-L",
+    "name": "Valve body large",
+    "kind": "RAW",
+    "make_or_buy": "BUY",
+    "base_uom": "pcs",
+    "aliases": [],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": 10,
+    "family": null
+   },
+   {
+    "id": "RB-BALL",
+    "name": "Stainless ball",
+    "kind": "RAW",
+    "make_or_buy": "BUY",
+    "base_uom": "pcs",
+    "aliases": [],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": 10,
+    "family": null
+   },
+   {
+    "id": "RB-SEAL",
+    "name": "PTFE seal kit",
+    "kind": "RAW",
+    "make_or_buy": "BUY",
+    "base_uom": "pcs",
+    "aliases": [],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": 10,
+    "family": null
+   },
+   {
+    "id": "RB-HANDLE",
+    "name": "Lever handle",
+    "kind": "RAW",
+    "make_or_buy": "BUY",
+    "base_uom": "pcs",
+    "aliases": [],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": 10,
+    "family": null
+   },
+   {
+    "id": "RB-STEM",
+    "name": "Valve stem",
+    "kind": "RAW",
+    "make_or_buy": "BUY",
+    "base_uom": "pcs",
+    "aliases": [],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": 10,
+    "family": null
+   },
+   {
+    "id": "VB-BALL-15",
+    "name": "Ball Valve DN15",
+    "kind": "FINISHED",
+    "make_or_buy": "MAKE",
+    "base_uom": "pcs",
+    "aliases": [
+     "dn15 ball valve",
+     "ball valve 15"
+    ],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": null,
+    "family": "ball"
+   },
+   {
+    "id": "VB-GATE-15",
+    "name": "Gate Valve DN15",
+    "kind": "FINISHED",
+    "make_or_buy": "MAKE",
+    "base_uom": "pcs",
+    "aliases": [
+     "dn15 gate valve",
+     "gate valve 15"
+    ],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": null,
+    "family": "gate"
+   },
+   {
+    "id": "VB-BALL-20",
+    "name": "Ball Valve DN20",
+    "kind": "FINISHED",
+    "make_or_buy": "MAKE",
+    "base_uom": "pcs",
+    "aliases": [
+     "dn20 ball valve",
+     "ball valve 20"
+    ],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": null,
+    "family": "ball"
+   },
+   {
+    "id": "VB-GATE-20",
+    "name": "Gate Valve DN20",
+    "kind": "FINISHED",
+    "make_or_buy": "MAKE",
+    "base_uom": "pcs",
+    "aliases": [
+     "dn20 gate valve",
+     "gate valve 20"
+    ],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": null,
+    "family": "gate"
+   },
+   {
+    "id": "VB-BALL-25",
+    "name": "Ball Valve DN25",
+    "kind": "FINISHED",
+    "make_or_buy": "MAKE",
+    "base_uom": "pcs",
+    "aliases": [
+     "dn25 ball valve",
+     "ball valve 25"
+    ],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": null,
+    "family": "ball"
+   },
+   {
+    "id": "VB-GATE-25",
+    "name": "Gate Valve DN25",
+    "kind": "FINISHED",
+    "make_or_buy": "MAKE",
+    "base_uom": "pcs",
+    "aliases": [
+     "dn25 gate valve",
+     "gate valve 25"
+    ],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": null,
+    "family": "gate"
+   },
+   {
+    "id": "VB-BALL-40",
+    "name": "Ball Valve DN40",
+    "kind": "FINISHED",
+    "make_or_buy": "MAKE",
+    "base_uom": "pcs",
+    "aliases": [
+     "dn40 ball valve",
+     "ball valve 40"
+    ],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": null,
+    "family": "ball"
+   },
+   {
+    "id": "VB-GATE-40",
+    "name": "Gate Valve DN40",
+    "kind": "FINISHED",
+    "make_or_buy": "MAKE",
+    "base_uom": "pcs",
+    "aliases": [
+     "dn40 gate valve",
+     "gate valve 40"
+    ],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": null,
+    "family": "gate"
+   },
+   {
+    "id": "VB-BALL-50",
+    "name": "Ball Valve DN50",
+    "kind": "FINISHED",
+    "make_or_buy": "MAKE",
+    "base_uom": "pcs",
+    "aliases": [
+     "dn50 ball valve",
+     "ball valve 50"
+    ],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": null,
+    "family": "ball"
+   },
+   {
+    "id": "VB-GATE-50",
+    "name": "Gate Valve DN50",
+    "kind": "FINISHED",
+    "make_or_buy": "MAKE",
+    "base_uom": "pcs",
+    "aliases": [
+     "dn50 gate valve",
+     "gate valve 50"
+    ],
+    "sales_uom": {
+     "uom": "pcs",
+     "pieces_per_uom": 1
+    },
+    "purchase_lead_days": null,
+    "family": "gate"
+   }
+  ],
+  "bom": [
+   {
+    "parent_id": "VB-BALL-15",
+    "children": [
+     {
+      "child_id": "RB-BODY-S",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-BALL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-SEAL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-HANDLE",
+      "qty_per": 1
+     }
+    ]
+   },
+   {
+    "parent_id": "VB-GATE-15",
+    "children": [
+     {
+      "child_id": "RB-BODY-S",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-STEM",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-SEAL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-HANDLE",
+      "qty_per": 1
+     }
+    ]
+   },
+   {
+    "parent_id": "VB-BALL-20",
+    "children": [
+     {
+      "child_id": "RB-BODY-S",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-BALL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-SEAL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-HANDLE",
+      "qty_per": 1
+     }
+    ]
+   },
+   {
+    "parent_id": "VB-GATE-20",
+    "children": [
+     {
+      "child_id": "RB-BODY-S",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-STEM",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-SEAL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-HANDLE",
+      "qty_per": 1
+     }
+    ]
+   },
+   {
+    "parent_id": "VB-BALL-25",
+    "children": [
+     {
+      "child_id": "RB-BODY-S",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-BALL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-SEAL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-HANDLE",
+      "qty_per": 1
+     }
+    ]
+   },
+   {
+    "parent_id": "VB-GATE-25",
+    "children": [
+     {
+      "child_id": "RB-BODY-S",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-STEM",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-SEAL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-HANDLE",
+      "qty_per": 1
+     }
+    ]
+   },
+   {
+    "parent_id": "VB-BALL-40",
+    "children": [
+     {
+      "child_id": "RB-BODY-L",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-BALL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-SEAL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-HANDLE",
+      "qty_per": 1
+     }
+    ]
+   },
+   {
+    "parent_id": "VB-GATE-40",
+    "children": [
+     {
+      "child_id": "RB-BODY-L",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-STEM",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-SEAL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-HANDLE",
+      "qty_per": 1
+     }
+    ]
+   },
+   {
+    "parent_id": "VB-BALL-50",
+    "children": [
+     {
+      "child_id": "RB-BODY-L",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-BALL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-SEAL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-HANDLE",
+      "qty_per": 1
+     }
+    ]
+   },
+   {
+    "parent_id": "VB-GATE-50",
+    "children": [
+     {
+      "child_id": "RB-BODY-L",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-STEM",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-SEAL",
+      "qty_per": 1
+     },
+     {
+      "child_id": "RB-HANDLE",
+      "qty_per": 1
+     }
+    ]
+   }
+  ],
+  "stock": [
+   {
+    "item_id": "RB-BODY-S",
+    "on_hand": 1280,
+    "reserved": 1160,
+    "blocked": 0
+   },
+   {
+    "item_id": "RB-BODY-L",
+    "on_hand": 590,
+    "reserved": 540,
+    "blocked": 0
+   },
+   {
+    "item_id": "RB-BALL",
+    "on_hand": 1100,
+    "reserved": 800,
+    "blocked": 0
+   },
+   {
+    "item_id": "RB-SEAL",
+    "on_hand": 1820,
+    "reserved": 1700,
+    "blocked": 0
+   },
+   {
+    "item_id": "RB-HANDLE",
+    "on_hand": 2000,
+    "reserved": 1700,
+    "blocked": 0
+   },
+   {
+    "item_id": "RB-STEM",
+    "on_hand": 1200,
+    "reserved": 900,
+    "blocked": 0
+   }
+  ],
+  "purchase_orders": [],
+  "prices": [
+   {
+    "id": "PR-VB-BALL-15",
+    "item_id": "VB-BALL-15",
+    "unit_price": 185,
+    "currency": "AED",
+    "valid_from": "2026-10-01",
+    "valid_to": "2027-03-31"
+   },
+   {
+    "id": "PR-VB-GATE-15",
+    "item_id": "VB-GATE-15",
+    "unit_price": 185,
+    "currency": "AED",
+    "valid_from": "2026-10-01",
+    "valid_to": "2027-03-31"
+   },
+   {
+    "id": "PR-VB-BALL-20",
+    "item_id": "VB-BALL-20",
+    "unit_price": 200,
+    "currency": "AED",
+    "valid_from": "2026-10-01",
+    "valid_to": "2027-03-31"
+   },
+   {
+    "id": "PR-VB-GATE-20",
+    "item_id": "VB-GATE-20",
+    "unit_price": 200,
+    "currency": "AED",
+    "valid_from": "2026-10-01",
+    "valid_to": "2027-03-31"
+   },
+   {
+    "id": "PR-VB-BALL-25",
+    "item_id": "VB-BALL-25",
+    "unit_price": 215,
+    "currency": "AED",
+    "valid_from": "2026-10-01",
+    "valid_to": "2027-03-31"
+   },
+   {
+    "id": "PR-VB-GATE-25",
+    "item_id": "VB-GATE-25",
+    "unit_price": 215,
+    "currency": "AED",
+    "valid_from": "2026-10-01",
+    "valid_to": "2027-03-31"
+   },
+   {
+    "id": "PR-VB-BALL-40",
+    "item_id": "VB-BALL-40",
+    "unit_price": 260,
+    "currency": "AED",
+    "valid_from": "2026-10-01",
+    "valid_to": "2027-03-31"
+   },
+   {
+    "id": "PR-VB-GATE-40",
+    "item_id": "VB-GATE-40",
+    "unit_price": 260,
+    "currency": "AED",
+    "valid_from": "2026-10-01",
+    "valid_to": "2027-03-31"
+   },
+   {
+    "id": "PR-VB-BALL-50",
+    "item_id": "VB-BALL-50",
+    "unit_price": 290,
+    "currency": "AED",
+    "valid_from": "2026-10-01",
+    "valid_to": "2027-03-31"
+   },
+   {
+    "id": "PR-VB-GATE-50",
+    "item_id": "VB-GATE-50",
+    "unit_price": 290,
+    "currency": "AED",
+    "valid_from": "2026-10-01",
+    "valid_to": "2027-03-31"
+   }
+  ],
+  "sales_orders": [
+   {
+    "id": "SO-00001",
+    "customer_id": "B03",
+    "item_id": "VB-GATE-20",
+    "qty": 80,
+    "unit": "pcs",
+    "committed_date": "2027-01-05",
+    "status": "OPEN",
+    "customer_po": "B-PO-0",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 80
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00002",
+    "customer_id": "B01",
+    "item_id": "VB-BALL-25",
+    "qty": 60,
+    "unit": "pcs",
+    "committed_date": "2027-01-06",
+    "status": "OPEN",
+    "customer_po": "B-PO-1",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 60
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00003",
+    "customer_id": "B03",
+    "item_id": "VB-GATE-50",
+    "qty": 80,
+    "unit": "pcs",
+    "committed_date": "2027-01-07",
+    "status": "OPEN",
+    "customer_po": "B-PO-2",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-L",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 80
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00004",
+    "customer_id": "B01",
+    "item_id": "VB-GATE-15",
+    "qty": 20,
+    "unit": "pcs",
+    "committed_date": "2026-12-31",
+    "status": "OPEN",
+    "customer_po": "B-PO-3",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 20
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00005",
+    "customer_id": "B03",
+    "item_id": "VB-BALL-15",
+    "qty": 60,
+    "unit": "pcs",
+    "committed_date": "2026-12-28",
+    "status": "OPEN",
+    "customer_po": "B-PO-4",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 60
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00006",
+    "customer_id": "B02",
+    "item_id": "VB-GATE-20",
+    "qty": 60,
+    "unit": "pcs",
+    "committed_date": "2027-01-05",
+    "status": "OPEN",
+    "customer_po": "B-PO-5",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 60
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00007",
+    "customer_id": "B02",
+    "item_id": "VB-GATE-50",
+    "qty": 20,
+    "unit": "pcs",
+    "committed_date": "2027-01-03",
+    "status": "OPEN",
+    "customer_po": "B-PO-6",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-L",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 20
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00008",
+    "customer_id": "B03",
+    "item_id": "VB-BALL-50",
+    "qty": 20,
+    "unit": "pcs",
+    "committed_date": "2027-01-12",
+    "status": "OPEN",
+    "customer_po": "B-PO-7",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-L",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 20
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00009",
+    "customer_id": "B04",
+    "item_id": "VB-GATE-40",
+    "qty": 20,
+    "unit": "pcs",
+    "committed_date": "2027-01-10",
+    "status": "OPEN",
+    "customer_po": "B-PO-8",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-L",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 20
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00010",
+    "customer_id": "B02",
+    "item_id": "VB-BALL-15",
+    "qty": 80,
+    "unit": "pcs",
+    "committed_date": "2026-12-30",
+    "status": "OPEN",
+    "customer_po": "B-PO-9",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 80
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00011",
+    "customer_id": "B04",
+    "item_id": "VB-GATE-50",
+    "qty": 80,
+    "unit": "pcs",
+    "committed_date": "2026-12-22",
+    "status": "OPEN",
+    "customer_po": "B-PO-10",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-L",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 80
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00012",
+    "customer_id": "B04",
+    "item_id": "VB-GATE-40",
+    "qty": 20,
+    "unit": "pcs",
+    "committed_date": "2027-01-13",
+    "status": "OPEN",
+    "customer_po": "B-PO-11",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-L",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 20
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00013",
+    "customer_id": "B01",
+    "item_id": "VB-GATE-25",
+    "qty": 60,
+    "unit": "pcs",
+    "committed_date": "2026-12-23",
+    "status": "OPEN",
+    "customer_po": "B-PO-12",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 60
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00014",
+    "customer_id": "B04",
+    "item_id": "VB-GATE-15",
+    "qty": 20,
+    "unit": "pcs",
+    "committed_date": "2026-12-21",
+    "status": "OPEN",
+    "customer_po": "B-PO-13",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 20
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00015",
+    "customer_id": "B02",
+    "item_id": "VB-BALL-25",
+    "qty": 60,
+    "unit": "pcs",
+    "committed_date": "2026-12-22",
+    "status": "OPEN",
+    "customer_po": "B-PO-14",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 60
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00016",
+    "customer_id": "B01",
+    "item_id": "VB-GATE-15",
+    "qty": 80,
+    "unit": "pcs",
+    "committed_date": "2027-01-05",
+    "status": "OPEN",
+    "customer_po": "B-PO-15",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 80
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00017",
+    "customer_id": "B04",
+    "item_id": "VB-GATE-40",
+    "qty": 80,
+    "unit": "pcs",
+    "committed_date": "2027-01-13",
+    "status": "OPEN",
+    "customer_po": "B-PO-16",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-L",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 80
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00018",
+    "customer_id": "B01",
+    "item_id": "VB-GATE-25",
+    "qty": 60,
+    "unit": "pcs",
+    "committed_date": "2027-01-17",
+    "status": "OPEN",
+    "customer_po": "B-PO-17",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 60
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00019",
+    "customer_id": "B04",
+    "item_id": "VB-BALL-15",
+    "qty": 60,
+    "unit": "pcs",
+    "committed_date": "2026-12-29",
+    "status": "OPEN",
+    "customer_po": "B-PO-18",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 60
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00020",
+    "customer_id": "B01",
+    "item_id": "VB-BALL-25",
+    "qty": 80,
+    "unit": "pcs",
+    "committed_date": "2027-01-17",
+    "status": "OPEN",
+    "customer_po": "B-PO-19",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 80
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00021",
+    "customer_id": "B04",
+    "item_id": "VB-GATE-40",
+    "qty": 60,
+    "unit": "pcs",
+    "committed_date": "2027-01-17",
+    "status": "OPEN",
+    "customer_po": "B-PO-20",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-L",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 60
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00022",
+    "customer_id": "B03",
+    "item_id": "VB-BALL-20",
+    "qty": 60,
+    "unit": "pcs",
+    "committed_date": "2026-12-27",
+    "status": "OPEN",
+    "customer_po": "B-PO-21",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 60
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 60
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00023",
+    "customer_id": "B04",
+    "item_id": "VB-BALL-25",
+    "qty": 80,
+    "unit": "pcs",
+    "committed_date": "2027-01-20",
+    "status": "OPEN",
+    "customer_po": "B-PO-22",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 80
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00024",
+    "customer_id": "B01",
+    "item_id": "VB-BALL-20",
+    "qty": 20,
+    "unit": "pcs",
+    "committed_date": "2027-01-19",
+    "status": "OPEN",
+    "customer_po": "B-PO-23",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 20
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00025",
+    "customer_id": "B02",
+    "item_id": "VB-GATE-15",
+    "qty": 80,
+    "unit": "pcs",
+    "committed_date": "2027-01-21",
+    "status": "OPEN",
+    "customer_po": "B-PO-24",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 80
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00026",
+    "customer_id": "B03",
+    "item_id": "VB-BALL-20",
+    "qty": 20,
+    "unit": "pcs",
+    "committed_date": "2027-01-21",
+    "status": "OPEN",
+    "customer_po": "B-PO-25",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 20
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 20
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00027",
+    "customer_id": "B04",
+    "item_id": "VB-GATE-50",
+    "qty": 80,
+    "unit": "pcs",
+    "committed_date": "2027-01-21",
+    "status": "OPEN",
+    "customer_po": "B-PO-26",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-L",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-STEM",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 80
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00028",
+    "customer_id": "B02",
+    "item_id": "VB-BALL-15",
+    "qty": 40,
+    "unit": "pcs",
+    "committed_date": "2027-01-24",
+    "status": "OPEN",
+    "customer_po": "B-PO-27",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 40
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 40
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 40
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 40
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00029",
+    "customer_id": "B03",
+    "item_id": "VB-BALL-40",
+    "qty": 80,
+    "unit": "pcs",
+    "committed_date": "2027-01-28",
+    "status": "OPEN",
+    "customer_po": "B-PO-28",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-L",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 80
+     }
+    ],
+    "source": "seed"
+   },
+   {
+    "id": "SO-00030",
+    "customer_id": "B03",
+    "item_id": "VB-BALL-15",
+    "qty": 80,
+    "unit": "pcs",
+    "committed_date": "2027-01-27",
+    "status": "OPEN",
+    "customer_po": "B-PO-29",
+    "created_at": "2026-12-14",
+    "reserved": [
+     {
+      "item_id": "RB-BODY-S",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-BALL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-SEAL",
+      "qty": 80
+     },
+     {
+      "item_id": "RB-HANDLE",
+      "qty": 80
+     }
+    ],
+    "source": "seed"
+   }
+  ]
+ },
+ "production": {
+  "factory": {
+   "id": "FAC-B",
+   "name": "Valve Works (Factory B)",
+   "timezone": "Asia/Dubai",
+   "currency": "AED",
+   "email_domain": "factory-b.example",
+   "dispatch_calendar_id": "CAL-B",
+   "policies": {
+    "provisional_hold_minutes": 60,
+    "offer_hold_hours": 24,
+    "dispatch_lead_working_days": 2,
+    "at_risk_probability_threshold": 0.6,
+    "likelihood_prior_strength": 10,
+    "horizon_days": 120,
+    "material_usable_after_receipt_days": 0,
+    "pre_approved_rules": [
+     "AUTO_NOTIFY_UNDER_REVIEW"
+    ]
+   }
+  },
+  "lines": [
+   {
+    "id": "VA",
+    "name": "Valve Assembly",
+    "calendar_id": "CAL-B",
+    "cost_per_hour": 90,
+    "status": "ACTIVE"
+   },
+   {
+    "id": "VT",
+    "name": "Pressure Test Bench",
+    "calendar_id": "CAL-B",
+    "cost_per_hour": 120,
+    "status": "ACTIVE"
+   }
+  ],
+  "calendars": [
+   {
+    "id": "CAL-B",
+    "name": "Sun-Thu, one shift",
+    "shifts": [
+     {
+      "weekdays": [
+       6,
+       0,
+       1,
+       2,
+       3
+      ],
+      "start": "07:00",
+      "end": "16:00"
+     }
+    ],
+    "holidays": [
+     "2026-12-02",
+     "2026-12-03",
+     "2027-01-01"
+    ]
+   }
+  ],
+  "maintenance": [],
+  "downtime": [],
+  "overtime_options": [],
+  "overtime_applied": [],
+  "routings": [
+   {
+    "item_id": "VB-BALL-15",
+    "operations": [
+     {
+      "seq": 1,
+      "name": "ASSEMBLY",
+      "eligible": [
+       {
+        "line_id": "VA",
+        "setup_min": 30,
+        "minutes_per_unit": 4.5
+       }
+      ]
+     },
+     {
+      "seq": 2,
+      "name": "PRESSURE_TEST",
+      "eligible": [
+       {
+        "line_id": "VT",
+        "setup_min": 15,
+        "minutes_per_unit": 2.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "item_id": "VB-GATE-15",
+    "operations": [
+     {
+      "seq": 1,
+      "name": "ASSEMBLY",
+      "eligible": [
+       {
+        "line_id": "VA",
+        "setup_min": 30,
+        "minutes_per_unit": 4.5
+       }
+      ]
+     },
+     {
+      "seq": 2,
+      "name": "PRESSURE_TEST",
+      "eligible": [
+       {
+        "line_id": "VT",
+        "setup_min": 15,
+        "minutes_per_unit": 2.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "item_id": "VB-BALL-20",
+    "operations": [
+     {
+      "seq": 1,
+      "name": "ASSEMBLY",
+      "eligible": [
+       {
+        "line_id": "VA",
+        "setup_min": 30,
+        "minutes_per_unit": 5.0
+       }
+      ]
+     },
+     {
+      "seq": 2,
+      "name": "PRESSURE_TEST",
+      "eligible": [
+       {
+        "line_id": "VT",
+        "setup_min": 15,
+        "minutes_per_unit": 2.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "item_id": "VB-GATE-20",
+    "operations": [
+     {
+      "seq": 1,
+      "name": "ASSEMBLY",
+      "eligible": [
+       {
+        "line_id": "VA",
+        "setup_min": 30,
+        "minutes_per_unit": 5.0
+       }
+      ]
+     },
+     {
+      "seq": 2,
+      "name": "PRESSURE_TEST",
+      "eligible": [
+       {
+        "line_id": "VT",
+        "setup_min": 15,
+        "minutes_per_unit": 2.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "item_id": "VB-BALL-25",
+    "operations": [
+     {
+      "seq": 1,
+      "name": "ASSEMBLY",
+      "eligible": [
+       {
+        "line_id": "VA",
+        "setup_min": 30,
+        "minutes_per_unit": 5.5
+       }
+      ]
+     },
+     {
+      "seq": 2,
+      "name": "PRESSURE_TEST",
+      "eligible": [
+       {
+        "line_id": "VT",
+        "setup_min": 15,
+        "minutes_per_unit": 2.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "item_id": "VB-GATE-25",
+    "operations": [
+     {
+      "seq": 1,
+      "name": "ASSEMBLY",
+      "eligible": [
+       {
+        "line_id": "VA",
+        "setup_min": 30,
+        "minutes_per_unit": 5.5
+       }
+      ]
+     },
+     {
+      "seq": 2,
+      "name": "PRESSURE_TEST",
+      "eligible": [
+       {
+        "line_id": "VT",
+        "setup_min": 15,
+        "minutes_per_unit": 2.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "item_id": "VB-BALL-40",
+    "operations": [
+     {
+      "seq": 1,
+      "name": "ASSEMBLY",
+      "eligible": [
+       {
+        "line_id": "VA",
+        "setup_min": 30,
+        "minutes_per_unit": 7.0
+       }
+      ]
+     },
+     {
+      "seq": 2,
+      "name": "PRESSURE_TEST",
+      "eligible": [
+       {
+        "line_id": "VT",
+        "setup_min": 15,
+        "minutes_per_unit": 2.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "item_id": "VB-GATE-40",
+    "operations": [
+     {
+      "seq": 1,
+      "name": "ASSEMBLY",
+      "eligible": [
+       {
+        "line_id": "VA",
+        "setup_min": 30,
+        "minutes_per_unit": 7.0
+       }
+      ]
+     },
+     {
+      "seq": 2,
+      "name": "PRESSURE_TEST",
+      "eligible": [
+       {
+        "line_id": "VT",
+        "setup_min": 15,
+        "minutes_per_unit": 2.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "item_id": "VB-BALL-50",
+    "operations": [
+     {
+      "seq": 1,
+      "name": "ASSEMBLY",
+      "eligible": [
+       {
+        "line_id": "VA",
+        "setup_min": 30,
+        "minutes_per_unit": 8.0
+       }
+      ]
+     },
+     {
+      "seq": 2,
+      "name": "PRESSURE_TEST",
+      "eligible": [
+       {
+        "line_id": "VT",
+        "setup_min": 15,
+        "minutes_per_unit": 2.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "item_id": "VB-GATE-50",
+    "operations": [
+     {
+      "seq": 1,
+      "name": "ASSEMBLY",
+      "eligible": [
+       {
+        "line_id": "VA",
+        "setup_min": 30,
+        "minutes_per_unit": 8.0
+       }
+      ]
+     },
+     {
+      "seq": 2,
+      "name": "PRESSURE_TEST",
+      "eligible": [
+       {
+        "line_id": "VT",
+        "setup_min": 15,
+        "minutes_per_unit": 2.0
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "work_orders": [
+   {
+    "id": "WO-00001",
+    "item_id": "VB-GATE-20",
+    "qty": 80,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-28",
+      "minutes": 378.0
+     },
+     {
+      "day": "2026-12-29",
+      "minutes": 52.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-28",
+    "planned_end": "2026-12-29",
+    "original_planned_end": "2026-12-29",
+    "sequence": "2026-12-28~WO-00001",
+    "sales_order_id": "SO-00001"
+   },
+   {
+    "id": "WO-00002",
+    "item_id": "VB-GATE-20",
+    "qty": 80,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2026-12-30",
+      "minutes": 175.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-30",
+    "planned_end": "2026-12-30",
+    "original_planned_end": "2026-12-30",
+    "sequence": "2026-12-30~WO-00002",
+    "sales_order_id": "SO-00001"
+   },
+   {
+    "id": "WO-00003",
+    "item_id": "VB-BALL-25",
+    "qty": 60,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-31",
+      "minutes": 360.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-31",
+    "planned_end": "2026-12-31",
+    "original_planned_end": "2026-12-31",
+    "sequence": "2026-12-31~WO-00003",
+    "sales_order_id": "SO-00002"
+   },
+   {
+    "id": "WO-00004",
+    "item_id": "VB-BALL-25",
+    "qty": 60,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-03",
+      "minutes": 135.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-03",
+    "planned_end": "2027-01-03",
+    "original_planned_end": "2027-01-03",
+    "sequence": "2027-01-03~WO-00004",
+    "sales_order_id": "SO-00002"
+   },
+   {
+    "id": "WO-00005",
+    "item_id": "VB-GATE-50",
+    "qty": 80,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-03",
+      "minutes": 378.0
+     },
+     {
+      "day": "2027-01-04",
+      "minutes": 292.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-03",
+    "planned_end": "2027-01-04",
+    "original_planned_end": "2027-01-04",
+    "sequence": "2027-01-03~WO-00005",
+    "sales_order_id": "SO-00003"
+   },
+   {
+    "id": "WO-00006",
+    "item_id": "VB-GATE-50",
+    "qty": 80,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-05",
+      "minutes": 175.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-05",
+    "planned_end": "2027-01-05",
+    "original_planned_end": "2027-01-05",
+    "sequence": "2027-01-05~WO-00006",
+    "sales_order_id": "SO-00003"
+   },
+   {
+    "id": "WO-00007",
+    "item_id": "VB-GATE-15",
+    "qty": 20,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-24",
+      "minutes": 120.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-24",
+    "planned_end": "2026-12-24",
+    "original_planned_end": "2026-12-24",
+    "sequence": "2026-12-24~WO-00007",
+    "sales_order_id": "SO-00004"
+   },
+   {
+    "id": "WO-00008",
+    "item_id": "VB-GATE-15",
+    "qty": 20,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2026-12-27",
+      "minutes": 55.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-27",
+    "planned_end": "2026-12-27",
+    "original_planned_end": "2026-12-27",
+    "sequence": "2026-12-27~WO-00008",
+    "sales_order_id": "SO-00004"
+   },
+   {
+    "id": "WO-00009",
+    "item_id": "VB-BALL-15",
+    "qty": 60,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-23",
+      "minutes": 300.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-23",
+    "planned_end": "2026-12-23",
+    "original_planned_end": "2026-12-23",
+    "sequence": "2026-12-23~WO-00009",
+    "sales_order_id": "SO-00005"
+   },
+   {
+    "id": "WO-00010",
+    "item_id": "VB-BALL-15",
+    "qty": 60,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2026-12-24",
+      "minutes": 135.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-24",
+    "planned_end": "2026-12-24",
+    "original_planned_end": "2026-12-24",
+    "sequence": "2026-12-24~WO-00010",
+    "sales_order_id": "SO-00005"
+   },
+   {
+    "id": "WO-00011",
+    "item_id": "VB-GATE-20",
+    "qty": 60,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-30",
+      "minutes": 330.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-30",
+    "planned_end": "2026-12-30",
+    "original_planned_end": "2026-12-30",
+    "sequence": "2026-12-30~WO-00011",
+    "sales_order_id": "SO-00006"
+   },
+   {
+    "id": "WO-00012",
+    "item_id": "VB-GATE-20",
+    "qty": 60,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2026-12-31",
+      "minutes": 135.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-31",
+    "planned_end": "2026-12-31",
+    "original_planned_end": "2026-12-31",
+    "sequence": "2026-12-31~WO-00012",
+    "sales_order_id": "SO-00006"
+   },
+   {
+    "id": "WO-00013",
+    "item_id": "VB-GATE-50",
+    "qty": 20,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-27",
+      "minutes": 190.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-27",
+    "planned_end": "2026-12-27",
+    "original_planned_end": "2026-12-27",
+    "sequence": "2026-12-27~WO-00013",
+    "sales_order_id": "SO-00007"
+   },
+   {
+    "id": "WO-00014",
+    "item_id": "VB-GATE-50",
+    "qty": 20,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2026-12-28",
+      "minutes": 55.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-28",
+    "planned_end": "2026-12-28",
+    "original_planned_end": "2026-12-28",
+    "sequence": "2026-12-28~WO-00014",
+    "sales_order_id": "SO-00007"
+   },
+   {
+    "id": "WO-00015",
+    "item_id": "VB-BALL-50",
+    "qty": 20,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-04",
+      "minutes": 86.0
+     },
+     {
+      "day": "2027-01-05",
+      "minutes": 104.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-04",
+    "planned_end": "2027-01-05",
+    "original_planned_end": "2027-01-05",
+    "sequence": "2027-01-04~WO-00015",
+    "sales_order_id": "SO-00008"
+   },
+   {
+    "id": "WO-00016",
+    "item_id": "VB-BALL-50",
+    "qty": 20,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-06",
+      "minutes": 55.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-06",
+    "planned_end": "2027-01-06",
+    "original_planned_end": "2027-01-06",
+    "sequence": "2027-01-06~WO-00016",
+    "sales_order_id": "SO-00008"
+   },
+   {
+    "id": "WO-00017",
+    "item_id": "VB-GATE-40",
+    "qty": 20,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-05",
+      "minutes": 170.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-05",
+    "planned_end": "2027-01-05",
+    "original_planned_end": "2027-01-05",
+    "sequence": "2027-01-05~WO-00017",
+    "sales_order_id": "SO-00009"
+   },
+   {
+    "id": "WO-00018",
+    "item_id": "VB-GATE-40",
+    "qty": 20,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-06",
+      "minutes": 55.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-06",
+    "planned_end": "2027-01-06",
+    "original_planned_end": "2027-01-06",
+    "sequence": "2027-01-06~WO-00018",
+    "sales_order_id": "SO-00009"
+   },
+   {
+    "id": "WO-00019",
+    "item_id": "VB-BALL-15",
+    "qty": 80,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-22",
+      "minutes": 378.0
+     },
+     {
+      "day": "2026-12-23",
+      "minutes": 12.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-22",
+    "planned_end": "2026-12-23",
+    "original_planned_end": "2026-12-23",
+    "sequence": "2026-12-22~WO-00019",
+    "sales_order_id": "SO-00010"
+   },
+   {
+    "id": "WO-00020",
+    "item_id": "VB-BALL-15",
+    "qty": 80,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2026-12-24",
+      "minutes": 175.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-24",
+    "planned_end": "2026-12-24",
+    "original_planned_end": "2026-12-24",
+    "sequence": "2026-12-24~WO-00020",
+    "sales_order_id": "SO-00010"
+   },
+   {
+    "id": "WO-00021",
+    "item_id": "VB-GATE-50",
+    "qty": 80,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-16",
+      "minutes": 378.0
+     },
+     {
+      "day": "2026-12-17",
+      "minutes": 292.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-16",
+    "planned_end": "2026-12-17",
+    "original_planned_end": "2026-12-17",
+    "sequence": "2026-12-16~WO-00021",
+    "sales_order_id": "SO-00011"
+   },
+   {
+    "id": "WO-00022",
+    "item_id": "VB-GATE-50",
+    "qty": 80,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2026-12-20",
+      "minutes": 175.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-20",
+    "planned_end": "2026-12-20",
+    "original_planned_end": "2026-12-20",
+    "sequence": "2026-12-20~WO-00022",
+    "sales_order_id": "SO-00011"
+   },
+   {
+    "id": "WO-00023",
+    "item_id": "VB-GATE-40",
+    "qty": 20,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-05",
+      "minutes": 104.0
+     },
+     {
+      "day": "2027-01-06",
+      "minutes": 66.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-05",
+    "planned_end": "2027-01-06",
+    "original_planned_end": "2027-01-06",
+    "sequence": "2027-01-05~WO-00023",
+    "sales_order_id": "SO-00012"
+   },
+   {
+    "id": "WO-00024",
+    "item_id": "VB-GATE-40",
+    "qty": 20,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-07",
+      "minutes": 55.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-07",
+    "planned_end": "2027-01-07",
+    "original_planned_end": "2027-01-07",
+    "sequence": "2027-01-07~WO-00024",
+    "sales_order_id": "SO-00012"
+   },
+   {
+    "id": "WO-00025",
+    "item_id": "VB-GATE-25",
+    "qty": 60,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-20",
+      "minutes": 360.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-20",
+    "planned_end": "2026-12-20",
+    "original_planned_end": "2026-12-20",
+    "sequence": "2026-12-20~WO-00025",
+    "sales_order_id": "SO-00013"
+   },
+   {
+    "id": "WO-00026",
+    "item_id": "VB-GATE-25",
+    "qty": 60,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2026-12-21",
+      "minutes": 135.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-21",
+    "planned_end": "2026-12-21",
+    "original_planned_end": "2026-12-21",
+    "sequence": "2026-12-21~WO-00026",
+    "sales_order_id": "SO-00013"
+   },
+   {
+    "id": "WO-00027",
+    "item_id": "VB-GATE-15",
+    "qty": 20,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-14",
+      "minutes": 120.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-14",
+    "planned_end": "2026-12-14",
+    "original_planned_end": "2026-12-14",
+    "sequence": "2026-12-14~WO-00027",
+    "sales_order_id": "SO-00014"
+   },
+   {
+    "id": "WO-00028",
+    "item_id": "VB-GATE-15",
+    "qty": 20,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2026-12-15",
+      "minutes": 55.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-15",
+    "planned_end": "2026-12-15",
+    "original_planned_end": "2026-12-15",
+    "sequence": "2026-12-15~WO-00028",
+    "sales_order_id": "SO-00014"
+   },
+   {
+    "id": "WO-00029",
+    "item_id": "VB-BALL-25",
+    "qty": 60,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-14",
+      "minutes": 258.0
+     },
+     {
+      "day": "2026-12-15",
+      "minutes": 102.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-14",
+    "planned_end": "2026-12-15",
+    "original_planned_end": "2026-12-15",
+    "sequence": "2026-12-14~WO-00029",
+    "sales_order_id": "SO-00015"
+   },
+   {
+    "id": "WO-00030",
+    "item_id": "VB-BALL-25",
+    "qty": 60,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2026-12-16",
+      "minutes": 135.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-16",
+    "planned_end": "2026-12-16",
+    "original_planned_end": "2026-12-16",
+    "sequence": "2026-12-16~WO-00030",
+    "sales_order_id": "SO-00015"
+   },
+   {
+    "id": "WO-00031",
+    "item_id": "VB-GATE-15",
+    "qty": 80,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-27",
+      "minutes": 188.0
+     },
+     {
+      "day": "2026-12-29",
+      "minutes": 202.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-27",
+    "planned_end": "2026-12-29",
+    "original_planned_end": "2026-12-29",
+    "sequence": "2026-12-27~WO-00031",
+    "sales_order_id": "SO-00016"
+   },
+   {
+    "id": "WO-00032",
+    "item_id": "VB-GATE-15",
+    "qty": 80,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2026-12-30",
+      "minutes": 175.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-30",
+    "planned_end": "2026-12-30",
+    "original_planned_end": "2026-12-30",
+    "sequence": "2026-12-30~WO-00032",
+    "sales_order_id": "SO-00016"
+   },
+   {
+    "id": "WO-00033",
+    "item_id": "VB-GATE-40",
+    "qty": 80,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-29",
+      "minutes": 124.0
+     },
+     {
+      "day": "2026-12-30",
+      "minutes": 48.0
+     },
+     {
+      "day": "2026-12-31",
+      "minutes": 18.0
+     },
+     {
+      "day": "2027-01-06",
+      "minutes": 312.0
+     },
+     {
+      "day": "2027-01-07",
+      "minutes": 88.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-29",
+    "planned_end": "2027-01-07",
+    "original_planned_end": "2027-01-07",
+    "sequence": "2026-12-29~WO-00033",
+    "sales_order_id": "SO-00017"
+   },
+   {
+    "id": "WO-00034",
+    "item_id": "VB-GATE-40",
+    "qty": 80,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-10",
+      "minutes": 175.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-10",
+    "planned_end": "2027-01-10",
+    "original_planned_end": "2027-01-10",
+    "sequence": "2027-01-10~WO-00034",
+    "sales_order_id": "SO-00017"
+   },
+   {
+    "id": "WO-00035",
+    "item_id": "VB-GATE-25",
+    "qty": 60,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-07",
+      "minutes": 290.0
+     },
+     {
+      "day": "2027-01-10",
+      "minutes": 70.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-07",
+    "planned_end": "2027-01-10",
+    "original_planned_end": "2027-01-10",
+    "sequence": "2027-01-07~WO-00035",
+    "sales_order_id": "SO-00018"
+   },
+   {
+    "id": "WO-00036",
+    "item_id": "VB-GATE-25",
+    "qty": 60,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-11",
+      "minutes": 135.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-11",
+    "planned_end": "2027-01-11",
+    "original_planned_end": "2027-01-11",
+    "sequence": "2027-01-11~WO-00036",
+    "sales_order_id": "SO-00018"
+   },
+   {
+    "id": "WO-00037",
+    "item_id": "VB-BALL-15",
+    "qty": 60,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-23",
+      "minutes": 66.0
+     },
+     {
+      "day": "2026-12-24",
+      "minutes": 234.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-23",
+    "planned_end": "2026-12-24",
+    "original_planned_end": "2026-12-24",
+    "sequence": "2026-12-23~WO-00037",
+    "sales_order_id": "SO-00019"
+   },
+   {
+    "id": "WO-00038",
+    "item_id": "VB-BALL-15",
+    "qty": 60,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2026-12-27",
+      "minutes": 135.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-27",
+    "planned_end": "2026-12-27",
+    "original_planned_end": "2026-12-27",
+    "sequence": "2026-12-27~WO-00038",
+    "sales_order_id": "SO-00019"
+   },
+   {
+    "id": "WO-00039",
+    "item_id": "VB-BALL-25",
+    "qty": 80,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-10",
+      "minutes": 308.0
+     },
+     {
+      "day": "2027-01-11",
+      "minutes": 162.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-10",
+    "planned_end": "2027-01-11",
+    "original_planned_end": "2027-01-11",
+    "sequence": "2027-01-10~WO-00039",
+    "sales_order_id": "SO-00020"
+   },
+   {
+    "id": "WO-00040",
+    "item_id": "VB-BALL-25",
+    "qty": 80,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-12",
+      "minutes": 175.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-12",
+    "planned_end": "2027-01-12",
+    "original_planned_end": "2027-01-12",
+    "sequence": "2027-01-12~WO-00040",
+    "sales_order_id": "SO-00020"
+   },
+   {
+    "id": "WO-00041",
+    "item_id": "VB-GATE-40",
+    "qty": 60,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-11",
+      "minutes": 216.0
+     },
+     {
+      "day": "2027-01-12",
+      "minutes": 234.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-11",
+    "planned_end": "2027-01-12",
+    "original_planned_end": "2027-01-12",
+    "sequence": "2027-01-11~WO-00041",
+    "sales_order_id": "SO-00021"
+   },
+   {
+    "id": "WO-00042",
+    "item_id": "VB-GATE-40",
+    "qty": 60,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-13",
+      "minutes": 135.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-13",
+    "planned_end": "2027-01-13",
+    "original_planned_end": "2027-01-13",
+    "sequence": "2027-01-13~WO-00042",
+    "sales_order_id": "SO-00021"
+   },
+   {
+    "id": "WO-00043",
+    "item_id": "VB-BALL-20",
+    "qty": 60,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-17",
+      "minutes": 86.0
+     },
+     {
+      "day": "2026-12-20",
+      "minutes": 18.0
+     },
+     {
+      "day": "2026-12-21",
+      "minutes": 226.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-17",
+    "planned_end": "2026-12-21",
+    "original_planned_end": "2026-12-21",
+    "sequence": "2026-12-17~WO-00043",
+    "sales_order_id": "SO-00022"
+   },
+   {
+    "id": "WO-00044",
+    "item_id": "VB-BALL-20",
+    "qty": 60,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2026-12-22",
+      "minutes": 135.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-22",
+    "planned_end": "2026-12-22",
+    "original_planned_end": "2026-12-22",
+    "sequence": "2026-12-22~WO-00044",
+    "sales_order_id": "SO-00022"
+   },
+   {
+    "id": "WO-00045",
+    "item_id": "VB-BALL-25",
+    "qty": 80,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2026-12-21",
+      "minutes": 152.0
+     },
+     {
+      "day": "2026-12-24",
+      "minutes": 24.0
+     },
+     {
+      "day": "2027-01-12",
+      "minutes": 144.0
+     },
+     {
+      "day": "2027-01-13",
+      "minutes": 150.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2026-12-21",
+    "planned_end": "2027-01-13",
+    "original_planned_end": "2027-01-13",
+    "sequence": "2026-12-21~WO-00045",
+    "sales_order_id": "SO-00023"
+   },
+   {
+    "id": "WO-00046",
+    "item_id": "VB-BALL-25",
+    "qty": 80,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-14",
+      "minutes": 175.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-14",
+    "planned_end": "2027-01-14",
+    "original_planned_end": "2027-01-14",
+    "sequence": "2027-01-14~WO-00046",
+    "sales_order_id": "SO-00023"
+   },
+   {
+    "id": "WO-00047",
+    "item_id": "VB-BALL-20",
+    "qty": 20,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-13",
+      "minutes": 130.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-13",
+    "planned_end": "2027-01-13",
+    "original_planned_end": "2027-01-13",
+    "sequence": "2027-01-13~WO-00047",
+    "sales_order_id": "SO-00024"
+   },
+   {
+    "id": "WO-00048",
+    "item_id": "VB-BALL-20",
+    "qty": 20,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-14",
+      "minutes": 55.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-14",
+    "planned_end": "2027-01-14",
+    "original_planned_end": "2027-01-14",
+    "sequence": "2027-01-14~WO-00048",
+    "sales_order_id": "SO-00024"
+   },
+   {
+    "id": "WO-00049",
+    "item_id": "VB-GATE-15",
+    "qty": 80,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-13",
+      "minutes": 98.0
+     },
+     {
+      "day": "2027-01-14",
+      "minutes": 292.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-13",
+    "planned_end": "2027-01-14",
+    "original_planned_end": "2027-01-14",
+    "sequence": "2027-01-13~WO-00049",
+    "sales_order_id": "SO-00025"
+   },
+   {
+    "id": "WO-00050",
+    "item_id": "VB-GATE-15",
+    "qty": 80,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-17",
+      "minutes": 175.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-17",
+    "planned_end": "2027-01-17",
+    "original_planned_end": "2027-01-17",
+    "sequence": "2027-01-17~WO-00050",
+    "sales_order_id": "SO-00025"
+   },
+   {
+    "id": "WO-00051",
+    "item_id": "VB-BALL-20",
+    "qty": 20,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-14",
+      "minutes": 86.0
+     },
+     {
+      "day": "2027-01-17",
+      "minutes": 44.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-14",
+    "planned_end": "2027-01-17",
+    "original_planned_end": "2027-01-17",
+    "sequence": "2027-01-14~WO-00051",
+    "sales_order_id": "SO-00026"
+   },
+   {
+    "id": "WO-00052",
+    "item_id": "VB-BALL-20",
+    "qty": 20,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-18",
+      "minutes": 55.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-18",
+    "planned_end": "2027-01-18",
+    "original_planned_end": "2027-01-18",
+    "sequence": "2027-01-18~WO-00052",
+    "sales_order_id": "SO-00026"
+   },
+   {
+    "id": "WO-00053",
+    "item_id": "VB-GATE-50",
+    "qty": 80,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-17",
+      "minutes": 334.0
+     },
+     {
+      "day": "2027-01-18",
+      "minutes": 336.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-17",
+    "planned_end": "2027-01-18",
+    "original_planned_end": "2027-01-18",
+    "sequence": "2027-01-17~WO-00053",
+    "sales_order_id": "SO-00027"
+   },
+   {
+    "id": "WO-00054",
+    "item_id": "VB-GATE-50",
+    "qty": 80,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-19",
+      "minutes": 175.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-19",
+    "planned_end": "2027-01-19",
+    "original_planned_end": "2027-01-19",
+    "sequence": "2027-01-19~WO-00054",
+    "sales_order_id": "SO-00027"
+   },
+   {
+    "id": "WO-00055",
+    "item_id": "VB-BALL-15",
+    "qty": 40,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-18",
+      "minutes": 42.0
+     },
+     {
+      "day": "2027-01-19",
+      "minutes": 168.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-18",
+    "planned_end": "2027-01-19",
+    "original_planned_end": "2027-01-19",
+    "sequence": "2027-01-18~WO-00055",
+    "sales_order_id": "SO-00028"
+   },
+   {
+    "id": "WO-00056",
+    "item_id": "VB-BALL-15",
+    "qty": 40,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-20",
+      "minutes": 95.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-20",
+    "planned_end": "2027-01-20",
+    "original_planned_end": "2027-01-20",
+    "sequence": "2027-01-20~WO-00056",
+    "sales_order_id": "SO-00028"
+   },
+   {
+    "id": "WO-00057",
+    "item_id": "VB-BALL-40",
+    "qty": 80,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-19",
+      "minutes": 210.0
+     },
+     {
+      "day": "2027-01-20",
+      "minutes": 378.0
+     },
+     {
+      "day": "2027-01-21",
+      "minutes": 2.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-19",
+    "planned_end": "2027-01-21",
+    "original_planned_end": "2027-01-21",
+    "sequence": "2027-01-19~WO-00057",
+    "sales_order_id": "SO-00029"
+   },
+   {
+    "id": "WO-00058",
+    "item_id": "VB-BALL-40",
+    "qty": 80,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-24",
+      "minutes": 175.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-24",
+    "planned_end": "2027-01-24",
+    "original_planned_end": "2027-01-24",
+    "sequence": "2027-01-24~WO-00058",
+    "sales_order_id": "SO-00029"
+   },
+   {
+    "id": "WO-00059",
+    "item_id": "VB-BALL-15",
+    "qty": 80,
+    "line_id": "VA",
+    "operation_seq": 1,
+    "segments": [
+     {
+      "day": "2027-01-21",
+      "minutes": 376.0
+     },
+     {
+      "day": "2027-01-24",
+      "minutes": 14.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-21",
+    "planned_end": "2027-01-24",
+    "original_planned_end": "2027-01-24",
+    "sequence": "2027-01-21~WO-00059",
+    "sales_order_id": "SO-00030"
+   },
+   {
+    "id": "WO-00060",
+    "item_id": "VB-BALL-15",
+    "qty": 80,
+    "line_id": "VT",
+    "operation_seq": 2,
+    "segments": [
+     {
+      "day": "2027-01-25",
+      "minutes": 175.0
+     }
+    ],
+    "status": "PLANNED",
+    "planned_start": "2027-01-25",
+    "planned_end": "2027-01-25",
+    "original_planned_end": "2027-01-25",
+    "sequence": "2027-01-25~WO-00060",
+    "sales_order_id": "SO-00030"
+   }
+  ],
+  "history": [
+   {
+    "work_order_id": "HB-00001",
+    "item_id": "VB-GATE-50",
+    "line_id": "VA",
+    "planned_completion": "2026-06-17",
+    "actual_completion": "2026-06-17",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00002",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-06-17",
+    "actual_completion": "2026-06-17",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00003",
+    "item_id": "VB-BALL-20",
+    "line_id": "VA",
+    "planned_completion": "2026-06-18",
+    "actual_completion": "2026-06-21",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00004",
+    "item_id": "VB-GATE-40",
+    "line_id": "VT",
+    "planned_completion": "2026-06-18",
+    "actual_completion": "2026-06-18",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00005",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-06-21",
+    "actual_completion": "2026-06-21",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00006",
+    "item_id": "VB-BALL-50",
+    "line_id": "VT",
+    "planned_completion": "2026-06-21",
+    "actual_completion": "2026-06-21",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00007",
+    "item_id": "VB-GATE-20",
+    "line_id": "VA",
+    "planned_completion": "2026-06-22",
+    "actual_completion": "2026-06-22",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00008",
+    "item_id": "VB-GATE-40",
+    "line_id": "VT",
+    "planned_completion": "2026-06-22",
+    "actual_completion": "2026-06-22",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00009",
+    "item_id": "VB-GATE-50",
+    "line_id": "VA",
+    "planned_completion": "2026-06-23",
+    "actual_completion": "2026-06-23",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00010",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-06-23",
+    "actual_completion": "2026-06-23",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00011",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-06-24",
+    "actual_completion": "2026-06-24",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00012",
+    "item_id": "VB-BALL-25",
+    "line_id": "VT",
+    "planned_completion": "2026-06-24",
+    "actual_completion": "2026-06-24",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00013",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-06-25",
+    "actual_completion": "2026-06-25",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00014",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-06-25",
+    "actual_completion": "2026-06-25",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00015",
+    "item_id": "VB-GATE-20",
+    "line_id": "VA",
+    "planned_completion": "2026-06-28",
+    "actual_completion": "2026-06-28",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00016",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-06-28",
+    "actual_completion": "2026-06-28",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00017",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-06-29",
+    "actual_completion": "2026-06-29",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00018",
+    "item_id": "VB-GATE-40",
+    "line_id": "VT",
+    "planned_completion": "2026-06-29",
+    "actual_completion": "2026-06-29",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00019",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-06-30",
+    "actual_completion": "2026-06-30",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00020",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-06-30",
+    "actual_completion": "2026-06-30",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00021",
+    "item_id": "VB-GATE-40",
+    "line_id": "VA",
+    "planned_completion": "2026-07-01",
+    "actual_completion": "2026-07-01",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00022",
+    "item_id": "VB-BALL-50",
+    "line_id": "VT",
+    "planned_completion": "2026-07-01",
+    "actual_completion": "2026-07-01",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00023",
+    "item_id": "VB-GATE-40",
+    "line_id": "VA",
+    "planned_completion": "2026-07-02",
+    "actual_completion": "2026-07-02",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00024",
+    "item_id": "VB-BALL-50",
+    "line_id": "VT",
+    "planned_completion": "2026-07-02",
+    "actual_completion": "2026-07-02",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00025",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-07-05",
+    "actual_completion": "2026-07-05",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00026",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-07-05",
+    "actual_completion": "2026-07-05",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00027",
+    "item_id": "VB-GATE-25",
+    "line_id": "VA",
+    "planned_completion": "2026-07-06",
+    "actual_completion": "2026-07-06",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00028",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-07-06",
+    "actual_completion": "2026-07-06",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00029",
+    "item_id": "VB-GATE-50",
+    "line_id": "VA",
+    "planned_completion": "2026-07-07",
+    "actual_completion": "2026-07-07",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00030",
+    "item_id": "VB-GATE-25",
+    "line_id": "VT",
+    "planned_completion": "2026-07-07",
+    "actual_completion": "2026-07-07",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00031",
+    "item_id": "VB-BALL-40",
+    "line_id": "VA",
+    "planned_completion": "2026-07-08",
+    "actual_completion": "2026-07-08",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00032",
+    "item_id": "VB-GATE-50",
+    "line_id": "VT",
+    "planned_completion": "2026-07-08",
+    "actual_completion": "2026-07-08",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00033",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-07-09",
+    "actual_completion": "2026-07-09",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00034",
+    "item_id": "VB-GATE-40",
+    "line_id": "VT",
+    "planned_completion": "2026-07-09",
+    "actual_completion": "2026-07-12",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00035",
+    "item_id": "VB-GATE-50",
+    "line_id": "VA",
+    "planned_completion": "2026-07-12",
+    "actual_completion": "2026-07-14",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00036",
+    "item_id": "VB-GATE-40",
+    "line_id": "VT",
+    "planned_completion": "2026-07-12",
+    "actual_completion": "2026-07-12",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00037",
+    "item_id": "VB-GATE-40",
+    "line_id": "VA",
+    "planned_completion": "2026-07-13",
+    "actual_completion": "2026-07-13",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00038",
+    "item_id": "VB-GATE-25",
+    "line_id": "VT",
+    "planned_completion": "2026-07-13",
+    "actual_completion": "2026-07-13",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00039",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-07-14",
+    "actual_completion": "2026-07-14",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00040",
+    "item_id": "VB-BALL-15",
+    "line_id": "VT",
+    "planned_completion": "2026-07-14",
+    "actual_completion": "2026-07-15",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00041",
+    "item_id": "VB-BALL-20",
+    "line_id": "VA",
+    "planned_completion": "2026-07-15",
+    "actual_completion": "2026-07-15",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00042",
+    "item_id": "VB-GATE-40",
+    "line_id": "VT",
+    "planned_completion": "2026-07-15",
+    "actual_completion": "2026-07-15",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00043",
+    "item_id": "VB-GATE-20",
+    "line_id": "VA",
+    "planned_completion": "2026-07-16",
+    "actual_completion": "2026-07-16",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00044",
+    "item_id": "VB-GATE-50",
+    "line_id": "VT",
+    "planned_completion": "2026-07-16",
+    "actual_completion": "2026-07-16",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00045",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-07-19",
+    "actual_completion": "2026-07-19",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00046",
+    "item_id": "VB-GATE-50",
+    "line_id": "VT",
+    "planned_completion": "2026-07-19",
+    "actual_completion": "2026-07-19",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00047",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-07-20",
+    "actual_completion": "2026-07-20",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00048",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-07-20",
+    "actual_completion": "2026-07-20",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00049",
+    "item_id": "VB-GATE-20",
+    "line_id": "VA",
+    "planned_completion": "2026-07-21",
+    "actual_completion": "2026-07-21",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00050",
+    "item_id": "VB-GATE-50",
+    "line_id": "VT",
+    "planned_completion": "2026-07-21",
+    "actual_completion": "2026-07-21",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00051",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-07-22",
+    "actual_completion": "2026-07-26",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00052",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-07-22",
+    "actual_completion": "2026-07-22",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00053",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-07-23",
+    "actual_completion": "2026-07-23",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00054",
+    "item_id": "VB-GATE-40",
+    "line_id": "VT",
+    "planned_completion": "2026-07-23",
+    "actual_completion": "2026-07-23",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00055",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-07-26",
+    "actual_completion": "2026-07-28",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00056",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-07-26",
+    "actual_completion": "2026-07-26",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00057",
+    "item_id": "VB-BALL-40",
+    "line_id": "VA",
+    "planned_completion": "2026-07-27",
+    "actual_completion": "2026-07-27",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00058",
+    "item_id": "VB-BALL-15",
+    "line_id": "VT",
+    "planned_completion": "2026-07-27",
+    "actual_completion": "2026-07-27",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00059",
+    "item_id": "VB-GATE-50",
+    "line_id": "VA",
+    "planned_completion": "2026-07-28",
+    "actual_completion": "2026-07-28",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00060",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-07-28",
+    "actual_completion": "2026-07-28",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00061",
+    "item_id": "VB-GATE-50",
+    "line_id": "VA",
+    "planned_completion": "2026-07-29",
+    "actual_completion": "2026-07-29",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00062",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-07-29",
+    "actual_completion": "2026-07-29",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00063",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-07-30",
+    "actual_completion": "2026-07-30",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00064",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-07-30",
+    "actual_completion": "2026-07-30",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00065",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-08-02",
+    "actual_completion": "2026-08-03",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00066",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-08-02",
+    "actual_completion": "2026-08-02",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00067",
+    "item_id": "VB-BALL-20",
+    "line_id": "VA",
+    "planned_completion": "2026-08-03",
+    "actual_completion": "2026-08-03",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00068",
+    "item_id": "VB-GATE-40",
+    "line_id": "VT",
+    "planned_completion": "2026-08-03",
+    "actual_completion": "2026-08-04",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00069",
+    "item_id": "VB-GATE-25",
+    "line_id": "VA",
+    "planned_completion": "2026-08-04",
+    "actual_completion": "2026-08-04",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00070",
+    "item_id": "VB-BALL-15",
+    "line_id": "VT",
+    "planned_completion": "2026-08-04",
+    "actual_completion": "2026-08-04",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00071",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-08-05",
+    "actual_completion": "2026-08-06",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00072",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-08-05",
+    "actual_completion": "2026-08-05",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00073",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-08-06",
+    "actual_completion": "2026-08-06",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00074",
+    "item_id": "VB-GATE-25",
+    "line_id": "VT",
+    "planned_completion": "2026-08-06",
+    "actual_completion": "2026-08-09",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00075",
+    "item_id": "VB-BALL-20",
+    "line_id": "VA",
+    "planned_completion": "2026-08-09",
+    "actual_completion": "2026-08-09",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00076",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-08-09",
+    "actual_completion": "2026-08-09",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00077",
+    "item_id": "VB-BALL-20",
+    "line_id": "VA",
+    "planned_completion": "2026-08-10",
+    "actual_completion": "2026-08-10",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00078",
+    "item_id": "VB-GATE-25",
+    "line_id": "VT",
+    "planned_completion": "2026-08-10",
+    "actual_completion": "2026-08-11",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00079",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-08-11",
+    "actual_completion": "2026-08-11",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00080",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-08-11",
+    "actual_completion": "2026-08-12",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00081",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-08-12",
+    "actual_completion": "2026-08-12",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00082",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-08-12",
+    "actual_completion": "2026-08-13",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00083",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-08-13",
+    "actual_completion": "2026-08-13",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00084",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-08-13",
+    "actual_completion": "2026-08-13",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00085",
+    "item_id": "VB-GATE-25",
+    "line_id": "VA",
+    "planned_completion": "2026-08-16",
+    "actual_completion": "2026-08-16",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00086",
+    "item_id": "VB-BALL-50",
+    "line_id": "VT",
+    "planned_completion": "2026-08-16",
+    "actual_completion": "2026-08-16",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00087",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-08-17",
+    "actual_completion": "2026-08-17",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00088",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-08-17",
+    "actual_completion": "2026-08-17",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00089",
+    "item_id": "VB-GATE-20",
+    "line_id": "VA",
+    "planned_completion": "2026-08-18",
+    "actual_completion": "2026-08-18",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00090",
+    "item_id": "VB-GATE-40",
+    "line_id": "VT",
+    "planned_completion": "2026-08-18",
+    "actual_completion": "2026-08-18",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00091",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-08-19",
+    "actual_completion": "2026-08-19",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00092",
+    "item_id": "VB-BALL-25",
+    "line_id": "VT",
+    "planned_completion": "2026-08-19",
+    "actual_completion": "2026-08-19",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00093",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-08-20",
+    "actual_completion": "2026-08-20",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00094",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-08-20",
+    "actual_completion": "2026-08-20",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00095",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-08-23",
+    "actual_completion": "2026-08-25",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00096",
+    "item_id": "VB-GATE-50",
+    "line_id": "VT",
+    "planned_completion": "2026-08-23",
+    "actual_completion": "2026-08-23",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00097",
+    "item_id": "VB-GATE-25",
+    "line_id": "VA",
+    "planned_completion": "2026-08-24",
+    "actual_completion": "2026-08-24",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00098",
+    "item_id": "VB-GATE-40",
+    "line_id": "VT",
+    "planned_completion": "2026-08-24",
+    "actual_completion": "2026-08-24",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00099",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-08-25",
+    "actual_completion": "2026-08-25",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00100",
+    "item_id": "VB-GATE-50",
+    "line_id": "VT",
+    "planned_completion": "2026-08-25",
+    "actual_completion": "2026-08-25",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00101",
+    "item_id": "VB-GATE-50",
+    "line_id": "VA",
+    "planned_completion": "2026-08-26",
+    "actual_completion": "2026-08-26",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00102",
+    "item_id": "VB-BALL-50",
+    "line_id": "VT",
+    "planned_completion": "2026-08-26",
+    "actual_completion": "2026-08-26",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00103",
+    "item_id": "VB-GATE-50",
+    "line_id": "VA",
+    "planned_completion": "2026-08-27",
+    "actual_completion": "2026-08-31",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00104",
+    "item_id": "VB-BALL-15",
+    "line_id": "VT",
+    "planned_completion": "2026-08-27",
+    "actual_completion": "2026-08-27",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00105",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-08-30",
+    "actual_completion": "2026-08-30",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00106",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-08-30",
+    "actual_completion": "2026-08-30",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00107",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-08-31",
+    "actual_completion": "2026-08-31",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00108",
+    "item_id": "VB-BALL-15",
+    "line_id": "VT",
+    "planned_completion": "2026-08-31",
+    "actual_completion": "2026-08-31",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00109",
+    "item_id": "VB-GATE-20",
+    "line_id": "VA",
+    "planned_completion": "2026-09-01",
+    "actual_completion": "2026-09-01",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00110",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-09-01",
+    "actual_completion": "2026-09-01",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00111",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-09-02",
+    "actual_completion": "2026-09-06",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00112",
+    "item_id": "VB-BALL-15",
+    "line_id": "VT",
+    "planned_completion": "2026-09-02",
+    "actual_completion": "2026-09-03",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00113",
+    "item_id": "VB-GATE-50",
+    "line_id": "VA",
+    "planned_completion": "2026-09-03",
+    "actual_completion": "2026-09-03",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00114",
+    "item_id": "VB-BALL-15",
+    "line_id": "VT",
+    "planned_completion": "2026-09-03",
+    "actual_completion": "2026-09-03",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00115",
+    "item_id": "VB-GATE-20",
+    "line_id": "VA",
+    "planned_completion": "2026-09-06",
+    "actual_completion": "2026-09-06",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00116",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-09-06",
+    "actual_completion": "2026-09-06",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00117",
+    "item_id": "VB-GATE-50",
+    "line_id": "VA",
+    "planned_completion": "2026-09-07",
+    "actual_completion": "2026-09-07",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00118",
+    "item_id": "VB-BALL-25",
+    "line_id": "VT",
+    "planned_completion": "2026-09-07",
+    "actual_completion": "2026-09-07",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00119",
+    "item_id": "VB-BALL-40",
+    "line_id": "VA",
+    "planned_completion": "2026-09-08",
+    "actual_completion": "2026-09-08",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00120",
+    "item_id": "VB-BALL-25",
+    "line_id": "VT",
+    "planned_completion": "2026-09-08",
+    "actual_completion": "2026-09-08",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00121",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-09-09",
+    "actual_completion": "2026-09-09",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00122",
+    "item_id": "VB-GATE-25",
+    "line_id": "VT",
+    "planned_completion": "2026-09-09",
+    "actual_completion": "2026-09-09",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00123",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-09-10",
+    "actual_completion": "2026-09-14",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00124",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-09-10",
+    "actual_completion": "2026-09-10",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00125",
+    "item_id": "VB-BALL-20",
+    "line_id": "VA",
+    "planned_completion": "2026-09-13",
+    "actual_completion": "2026-09-14",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00126",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-09-13",
+    "actual_completion": "2026-09-13",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00127",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-09-14",
+    "actual_completion": "2026-09-14",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00128",
+    "item_id": "VB-GATE-25",
+    "line_id": "VT",
+    "planned_completion": "2026-09-14",
+    "actual_completion": "2026-09-14",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00129",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-09-15",
+    "actual_completion": "2026-09-17",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00130",
+    "item_id": "VB-GATE-50",
+    "line_id": "VT",
+    "planned_completion": "2026-09-15",
+    "actual_completion": "2026-09-16",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00131",
+    "item_id": "VB-GATE-20",
+    "line_id": "VA",
+    "planned_completion": "2026-09-16",
+    "actual_completion": "2026-09-16",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00132",
+    "item_id": "VB-BALL-25",
+    "line_id": "VT",
+    "planned_completion": "2026-09-16",
+    "actual_completion": "2026-09-16",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00133",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-09-17",
+    "actual_completion": "2026-09-17",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00134",
+    "item_id": "VB-BALL-50",
+    "line_id": "VT",
+    "planned_completion": "2026-09-17",
+    "actual_completion": "2026-09-17",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00135",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-09-20",
+    "actual_completion": "2026-09-20",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00136",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-09-20",
+    "actual_completion": "2026-09-20",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00137",
+    "item_id": "VB-BALL-40",
+    "line_id": "VA",
+    "planned_completion": "2026-09-21",
+    "actual_completion": "2026-09-21",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00138",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-09-21",
+    "actual_completion": "2026-09-21",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00139",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-09-22",
+    "actual_completion": "2026-09-22",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00140",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-09-22",
+    "actual_completion": "2026-09-23",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00141",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-09-23",
+    "actual_completion": "2026-09-23",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00142",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-09-23",
+    "actual_completion": "2026-09-24",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00143",
+    "item_id": "VB-BALL-40",
+    "line_id": "VA",
+    "planned_completion": "2026-09-24",
+    "actual_completion": "2026-09-24",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00144",
+    "item_id": "VB-BALL-50",
+    "line_id": "VT",
+    "planned_completion": "2026-09-24",
+    "actual_completion": "2026-09-24",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00145",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-09-27",
+    "actual_completion": "2026-09-27",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00146",
+    "item_id": "VB-GATE-25",
+    "line_id": "VT",
+    "planned_completion": "2026-09-27",
+    "actual_completion": "2026-09-27",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00147",
+    "item_id": "VB-BALL-40",
+    "line_id": "VA",
+    "planned_completion": "2026-09-28",
+    "actual_completion": "2026-09-29",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00148",
+    "item_id": "VB-GATE-40",
+    "line_id": "VT",
+    "planned_completion": "2026-09-28",
+    "actual_completion": "2026-09-28",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00149",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-09-29",
+    "actual_completion": "2026-09-29",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00150",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-09-29",
+    "actual_completion": "2026-09-29",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00151",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-09-30",
+    "actual_completion": "2026-09-30",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00152",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-09-30",
+    "actual_completion": "2026-09-30",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00153",
+    "item_id": "VB-GATE-25",
+    "line_id": "VA",
+    "planned_completion": "2026-10-01",
+    "actual_completion": "2026-10-01",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00154",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-10-01",
+    "actual_completion": "2026-10-01",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00155",
+    "item_id": "VB-GATE-20",
+    "line_id": "VA",
+    "planned_completion": "2026-10-04",
+    "actual_completion": "2026-10-04",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00156",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-10-04",
+    "actual_completion": "2026-10-05",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00157",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-10-05",
+    "actual_completion": "2026-10-05",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00158",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-10-05",
+    "actual_completion": "2026-10-05",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00159",
+    "item_id": "VB-GATE-40",
+    "line_id": "VA",
+    "planned_completion": "2026-10-06",
+    "actual_completion": "2026-10-06",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00160",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-10-06",
+    "actual_completion": "2026-10-06",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00161",
+    "item_id": "VB-GATE-40",
+    "line_id": "VA",
+    "planned_completion": "2026-10-07",
+    "actual_completion": "2026-10-07",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00162",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-10-07",
+    "actual_completion": "2026-10-07",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00163",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-10-08",
+    "actual_completion": "2026-10-08",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00164",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-10-08",
+    "actual_completion": "2026-10-08",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00165",
+    "item_id": "VB-GATE-40",
+    "line_id": "VA",
+    "planned_completion": "2026-10-11",
+    "actual_completion": "2026-10-11",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00166",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-10-11",
+    "actual_completion": "2026-10-11",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00167",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-10-12",
+    "actual_completion": "2026-10-12",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00168",
+    "item_id": "VB-BALL-25",
+    "line_id": "VT",
+    "planned_completion": "2026-10-12",
+    "actual_completion": "2026-10-12",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00169",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-10-13",
+    "actual_completion": "2026-10-13",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00170",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-10-13",
+    "actual_completion": "2026-10-13",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00171",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-10-14",
+    "actual_completion": "2026-10-14",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00172",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-10-14",
+    "actual_completion": "2026-10-14",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00173",
+    "item_id": "VB-BALL-40",
+    "line_id": "VA",
+    "planned_completion": "2026-10-15",
+    "actual_completion": "2026-10-15",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00174",
+    "item_id": "VB-GATE-25",
+    "line_id": "VT",
+    "planned_completion": "2026-10-15",
+    "actual_completion": "2026-10-15",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00175",
+    "item_id": "VB-GATE-40",
+    "line_id": "VA",
+    "planned_completion": "2026-10-18",
+    "actual_completion": "2026-10-18",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00176",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-10-18",
+    "actual_completion": "2026-10-18",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00177",
+    "item_id": "VB-GATE-40",
+    "line_id": "VA",
+    "planned_completion": "2026-10-19",
+    "actual_completion": "2026-10-20",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00178",
+    "item_id": "VB-BALL-50",
+    "line_id": "VT",
+    "planned_completion": "2026-10-19",
+    "actual_completion": "2026-10-19",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00179",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-10-20",
+    "actual_completion": "2026-10-21",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00180",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-10-20",
+    "actual_completion": "2026-10-20",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00181",
+    "item_id": "VB-GATE-40",
+    "line_id": "VA",
+    "planned_completion": "2026-10-21",
+    "actual_completion": "2026-10-25",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00182",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-10-21",
+    "actual_completion": "2026-10-21",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00183",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-10-22",
+    "actual_completion": "2026-10-22",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00184",
+    "item_id": "VB-GATE-25",
+    "line_id": "VT",
+    "planned_completion": "2026-10-22",
+    "actual_completion": "2026-10-22",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00185",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-10-25",
+    "actual_completion": "2026-10-25",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00186",
+    "item_id": "VB-BALL-25",
+    "line_id": "VT",
+    "planned_completion": "2026-10-25",
+    "actual_completion": "2026-10-26",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00187",
+    "item_id": "VB-GATE-40",
+    "line_id": "VA",
+    "planned_completion": "2026-10-26",
+    "actual_completion": "2026-10-26",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00188",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-10-26",
+    "actual_completion": "2026-10-27",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00189",
+    "item_id": "VB-GATE-25",
+    "line_id": "VA",
+    "planned_completion": "2026-10-27",
+    "actual_completion": "2026-10-27",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00190",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-10-27",
+    "actual_completion": "2026-10-27",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00191",
+    "item_id": "VB-BALL-20",
+    "line_id": "VA",
+    "planned_completion": "2026-10-28",
+    "actual_completion": "2026-10-28",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00192",
+    "item_id": "VB-BALL-25",
+    "line_id": "VT",
+    "planned_completion": "2026-10-28",
+    "actual_completion": "2026-10-28",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00193",
+    "item_id": "VB-GATE-25",
+    "line_id": "VA",
+    "planned_completion": "2026-10-29",
+    "actual_completion": "2026-10-29",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00194",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-10-29",
+    "actual_completion": "2026-10-29",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00195",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-11-01",
+    "actual_completion": "2026-11-01",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00196",
+    "item_id": "VB-GATE-25",
+    "line_id": "VT",
+    "planned_completion": "2026-11-01",
+    "actual_completion": "2026-11-01",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00197",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-11-02",
+    "actual_completion": "2026-11-02",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00198",
+    "item_id": "VB-GATE-40",
+    "line_id": "VT",
+    "planned_completion": "2026-11-02",
+    "actual_completion": "2026-11-02",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00199",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-11-03",
+    "actual_completion": "2026-11-03",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00200",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-11-03",
+    "actual_completion": "2026-11-03",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00201",
+    "item_id": "VB-GATE-40",
+    "line_id": "VA",
+    "planned_completion": "2026-11-04",
+    "actual_completion": "2026-11-04",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00202",
+    "item_id": "VB-GATE-25",
+    "line_id": "VT",
+    "planned_completion": "2026-11-04",
+    "actual_completion": "2026-11-04",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00203",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-11-05",
+    "actual_completion": "2026-11-05",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00204",
+    "item_id": "VB-BALL-15",
+    "line_id": "VT",
+    "planned_completion": "2026-11-05",
+    "actual_completion": "2026-11-05",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00205",
+    "item_id": "VB-GATE-50",
+    "line_id": "VA",
+    "planned_completion": "2026-11-08",
+    "actual_completion": "2026-11-08",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00206",
+    "item_id": "VB-GATE-50",
+    "line_id": "VT",
+    "planned_completion": "2026-11-08",
+    "actual_completion": "2026-11-08",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00207",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-11-09",
+    "actual_completion": "2026-11-09",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00208",
+    "item_id": "VB-GATE-50",
+    "line_id": "VT",
+    "planned_completion": "2026-11-09",
+    "actual_completion": "2026-11-09",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00209",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-11-10",
+    "actual_completion": "2026-11-10",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00210",
+    "item_id": "VB-BALL-50",
+    "line_id": "VT",
+    "planned_completion": "2026-11-10",
+    "actual_completion": "2026-11-10",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00211",
+    "item_id": "VB-BALL-40",
+    "line_id": "VA",
+    "planned_completion": "2026-11-11",
+    "actual_completion": "2026-11-12",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00212",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-11-11",
+    "actual_completion": "2026-11-11",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00213",
+    "item_id": "VB-GATE-20",
+    "line_id": "VA",
+    "planned_completion": "2026-11-12",
+    "actual_completion": "2026-11-12",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00214",
+    "item_id": "VB-BALL-50",
+    "line_id": "VT",
+    "planned_completion": "2026-11-12",
+    "actual_completion": "2026-11-12",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00215",
+    "item_id": "VB-GATE-40",
+    "line_id": "VA",
+    "planned_completion": "2026-11-15",
+    "actual_completion": "2026-11-15",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00216",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-11-15",
+    "actual_completion": "2026-11-15",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00217",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-11-16",
+    "actual_completion": "2026-11-16",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00218",
+    "item_id": "VB-BALL-50",
+    "line_id": "VT",
+    "planned_completion": "2026-11-16",
+    "actual_completion": "2026-11-16",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00219",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-11-17",
+    "actual_completion": "2026-11-17",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00220",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-11-17",
+    "actual_completion": "2026-11-17",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00221",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-11-18",
+    "actual_completion": "2026-11-18",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00222",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-11-18",
+    "actual_completion": "2026-11-18",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00223",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-11-19",
+    "actual_completion": "2026-11-19",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00224",
+    "item_id": "VB-BALL-15",
+    "line_id": "VT",
+    "planned_completion": "2026-11-19",
+    "actual_completion": "2026-11-19",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00225",
+    "item_id": "VB-BALL-40",
+    "line_id": "VA",
+    "planned_completion": "2026-11-22",
+    "actual_completion": "2026-11-22",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00226",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-11-22",
+    "actual_completion": "2026-11-22",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00227",
+    "item_id": "VB-BALL-50",
+    "line_id": "VA",
+    "planned_completion": "2026-11-23",
+    "actual_completion": "2026-11-23",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00228",
+    "item_id": "VB-BALL-50",
+    "line_id": "VT",
+    "planned_completion": "2026-11-23",
+    "actual_completion": "2026-11-23",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00229",
+    "item_id": "VB-BALL-20",
+    "line_id": "VA",
+    "planned_completion": "2026-11-24",
+    "actual_completion": "2026-11-25",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00230",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-11-24",
+    "actual_completion": "2026-11-24",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00231",
+    "item_id": "VB-BALL-40",
+    "line_id": "VA",
+    "planned_completion": "2026-11-25",
+    "actual_completion": "2026-11-25",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00232",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-11-25",
+    "actual_completion": "2026-11-25",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00233",
+    "item_id": "VB-BALL-15",
+    "line_id": "VA",
+    "planned_completion": "2026-11-26",
+    "actual_completion": "2026-11-26",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00234",
+    "item_id": "VB-BALL-15",
+    "line_id": "VT",
+    "planned_completion": "2026-11-26",
+    "actual_completion": "2026-11-26",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00235",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-11-29",
+    "actual_completion": "2026-11-29",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00236",
+    "item_id": "VB-GATE-25",
+    "line_id": "VT",
+    "planned_completion": "2026-11-29",
+    "actual_completion": "2026-11-29",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00237",
+    "item_id": "VB-BALL-40",
+    "line_id": "VA",
+    "planned_completion": "2026-11-30",
+    "actual_completion": "2026-11-30",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00238",
+    "item_id": "VB-BALL-40",
+    "line_id": "VT",
+    "planned_completion": "2026-11-30",
+    "actual_completion": "2026-11-30",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00239",
+    "item_id": "VB-GATE-20",
+    "line_id": "VA",
+    "planned_completion": "2026-12-01",
+    "actual_completion": "2026-12-01",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00240",
+    "item_id": "VB-GATE-15",
+    "line_id": "VT",
+    "planned_completion": "2026-12-01",
+    "actual_completion": "2026-12-01",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00241",
+    "item_id": "VB-GATE-25",
+    "line_id": "VA",
+    "planned_completion": "2026-12-06",
+    "actual_completion": "2026-12-06",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00242",
+    "item_id": "VB-GATE-20",
+    "line_id": "VT",
+    "planned_completion": "2026-12-06",
+    "actual_completion": "2026-12-06",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00243",
+    "item_id": "VB-BALL-40",
+    "line_id": "VA",
+    "planned_completion": "2026-12-07",
+    "actual_completion": "2026-12-07",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00244",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-12-07",
+    "actual_completion": "2026-12-07",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00245",
+    "item_id": "VB-BALL-25",
+    "line_id": "VA",
+    "planned_completion": "2026-12-08",
+    "actual_completion": "2026-12-08",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00246",
+    "item_id": "VB-BALL-20",
+    "line_id": "VT",
+    "planned_completion": "2026-12-08",
+    "actual_completion": "2026-12-08",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00247",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-12-09",
+    "actual_completion": "2026-12-09",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00248",
+    "item_id": "VB-GATE-50",
+    "line_id": "VT",
+    "planned_completion": "2026-12-09",
+    "actual_completion": "2026-12-09",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00249",
+    "item_id": "VB-GATE-15",
+    "line_id": "VA",
+    "planned_completion": "2026-12-10",
+    "actual_completion": "2026-12-10",
+    "planned_qty": 40,
+    "completed_qty": 40
+   },
+   {
+    "work_order_id": "HB-00250",
+    "item_id": "VB-BALL-15",
+    "line_id": "VT",
+    "planned_completion": "2026-12-10",
+    "actual_completion": "2026-12-10",
+    "planned_qty": 40,
+    "completed_qty": 40
+   }
+  ]
+ },
+ "mailbox": {
+  "messages": []
+ }
+}
