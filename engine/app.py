@@ -119,7 +119,8 @@ def tick(factory_id: str | None = None):
 
 @app.get("/admin/clock")
 def get_clock():
-    return {"now": clock.now_iso(), "frozen": clock.CLOCK_FILE.exists()}
+    return {"now": clock.now_iso(), "mode": "running from a set start" if clock.is_running() else
+            ("frozen" if clock.CLOCK_FILE.exists() else "real time")}
 
 
 @app.post("/admin/clock")
@@ -128,6 +129,8 @@ def set_clock(body: dict = Body(...)):
         clock.unfreeze()
     if body.get("freeze"):
         clock.freeze(body["freeze"])
+    if body.get("run_from"):
+        clock.run_from(body["run_from"])
     if body.get("advance_minutes"):
         clock.advance(float(body["advance_minutes"]))
     return get_clock()

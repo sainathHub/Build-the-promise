@@ -1,10 +1,12 @@
 """One controllable clock shared by every process.
 
-If var/clock.json exists and holds {"frozen": "<iso datetime>"}, every process
-sees that time. Tests and the run log freeze and advance it; otherwise real time.
+var/clock.json, if present, holds either {"frozen": "<iso>"} (time stands still: tests, run log) or
+{"start": "<iso>", "real_start": <epoch seconds>} (time runs at normal speed from that start: the demo
+starts at the seed data's Monday 16:40 whatever day it is run). Without the file: real time.
 """
 import json
 import os
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -18,6 +20,8 @@ def now() -> datetime:
         data = json.loads(CLOCK_FILE.read_text())
         if data.get("frozen"):
             return datetime.fromisoformat(data["frozen"])
+        if data.get("start"):
+            return datetime.fromisoformat(data["start"]) + timedelta(seconds=time.time() - data["real_start"])
     except (FileNotFoundError, ValueError):
         pass
     return datetime.now(DEFAULT_TZ)
@@ -27,18 +31,39 @@ def now_iso() -> str:
     return now().isoformat(timespec="seconds")
 
 
-def freeze(at: datetime | str) -> None:
+def _write(data: dict) -> None:
     VAR_DIR.mkdir(parents=True, exist_ok=True)
-    iso = at if isinstance(at, str) else at.isoformat(timespec="seconds")
-    datetime.fromisoformat(iso)  # validate
     tmp = CLOCK_FILE.with_suffix(".tmp")
-    tmp.write_text(json.dumps({"frozen": iso}))
+    tmp.write_text(json.dumps(data))
     tmp.replace(CLOCK_FILE)
 
 
+def _iso(at: datetime | str) -> str:
+    iso = at if isinstance(at, str) else at.isoformat(timespec="seconds")
+    datetime.fromisoformat(iso)  # validate
+    return iso
+
+
+def freeze(at: datetime | str) -> None:
+    _write({"frozen": _iso(at)})
+
+
+def run_from(at: datetime | str) -> None:
+    """Let time run at normal speed starting from `at`."""
+    _write({"start": _iso(at), "real_start": time.time()})
+
+
+def is_running() -> bool:
+    try:
+        return bool(json.loads(CLOCK_FILE.read_text()).get("start"))
+    except (FileNotFoundError, ValueError):
+        return False
+
+
 def advance(minutes: float) -> datetime:
+    """Jump forward; a running clock keeps running from the new time."""
     t = now() + timedelta(minutes=minutes)
-    freeze(t)
+    (run_from if is_running() else freeze)(t.isoformat(timespec="seconds"))
     return t
 
 

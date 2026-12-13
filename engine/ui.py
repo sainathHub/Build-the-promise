@@ -66,7 +66,8 @@ by <input name=requested_date type=date></p>
 <p>Line <select name=line_id>{% for l in lines %}<option value="{{l.id}}">{{l.name}}</option>{% endfor %}</select> down</p>
 <p>from <input name=start size=19 value="{{tomorrow}}T06:00"> to <input name=end size=19 value="{{dayafter}}T22:00"></p>
 <p><input name=reason size=30 value="Breakdown"> <button>Record downtime</button></p></form>
-<form method=post action="/ui/tick"><input type=hidden name=factory value="{{factory}}"><button>Check for changes now</button></form></div>
+<form method=post action="/ui/tick"><input type=hidden name=factory value="{{factory}}"><button>Check for changes now</button></form>
+<form method=post action="/ui/clock" class=small>Factory clock: move forward <input name=minutes size=4 value=15> minutes <button>Go</button></form></div>
 </div>
 <h3>Open changes needing a decision</h3>
 <table><tr><th>Impact</th><th>Detected</th><th>Promises at risk</th><th>Proposals</th></tr>
@@ -229,6 +230,11 @@ def mount(app):
     def tick(request: Request, factory: str = Form(...)):
         out = impactmod.tick(factory)
         return _back(f"/ui?factory={factory}", f"Checked: {len(out['messages'])} message(s), {out['triggers']} change(s), {len(out['expired'])} hold(s) expired")
+
+    @app.post("/ui/clock")
+    def move_clock(request: Request, minutes: float = Form(...)):
+        t = clock.advance(minutes)
+        return _back(request.headers.get("referer", "/ui").split("?flash")[0].split("&flash")[0], f"Clock moved to {t.isoformat()[:16].replace('T', ' ')}")
 
     @app.get("/ui/enquiries/{eid}", response_class=HTMLResponse)
     def enquiry(request: Request, eid: str):
