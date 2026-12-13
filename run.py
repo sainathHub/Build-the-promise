@@ -15,12 +15,13 @@ from pathlib import Path
 import httpx
 
 ROOT = Path(__file__).resolve().parent
+BASE = int(os.environ.get("PORT_BASE", "8700"))
 SERVICES = [
-    ("mailbox", "standins.mailbox.app:app", 8701),
-    ("erp", "standins.erp.app:app", 8702),
-    ("production", "standins.production.app:app", 8703),
-    ("customer_feed", "standins.customer_feed.app:app", 8704),
-    ("engine", "engine.app:app", 8700),
+    ("mailbox", "standins.mailbox.app:app", BASE + 1),
+    ("erp", "standins.erp.app:app", BASE + 2),
+    ("production", "standins.production.app:app", BASE + 3),
+    ("customer_feed", "standins.customer_feed.app:app", BASE + 4),
+    ("engine", "engine.app:app", BASE),
 ]
 
 
@@ -41,7 +42,7 @@ def main() -> None:
     ap.add_argument("--reseed", action="store_true", help="wipe local data and load the seed factories again")
     ap.add_argument("--no-seed", action="store_true")
     args = ap.parse_args()
-    var = ROOT / "var"
+    var = Path(os.environ.get("PROMISE_VAR", ROOT / "var"))
     if args.reseed and var.exists():
         shutil.rmtree(var)
     fresh = not (var / "engine.db").exists()
@@ -57,12 +58,12 @@ def main() -> None:
     try:
         for _, _, port in SERVICES:
             wait_health(port)
-        print("services up: engine :8700 | mailbox :8701 | erp :8702 | production :8703 | customer feed :8704")
+        print(f"services up: engine :{BASE} | mailbox :{BASE+1} | erp :{BASE+2} | production :{BASE+3} | customer feed :{BASE+4}")
         if fresh and not args.no_seed:
-            subprocess.run([sys.executable, "-m", "scripts.load_factory", "seed/factory_a/bundle.json"], cwd=ROOT, env=env, check=True)
-            subprocess.run([sys.executable, "-m", "scripts.load_factory", "seed/factory_b/bundle.json"], cwd=ROOT, env=env, check=True)
-        print("planner view:  http://127.0.0.1:8700/ui")
-        print("customer view: http://127.0.0.1:8704/ui   (tokens listed in the planner view under Customers)")
+            subprocess.run([sys.executable, "-m", "scripts.load_factory", "seed/factory_a/bundle.json", "--engine", f"http://127.0.0.1:{BASE}"], cwd=ROOT, env=env, check=True)
+            subprocess.run([sys.executable, "-m", "scripts.load_factory", "seed/factory_b/bundle.json", "--engine", f"http://127.0.0.1:{BASE}"], cwd=ROOT, env=env, check=True)
+        print(f"planner view:  http://127.0.0.1:{BASE}/ui")
+        print(f"customer view: http://127.0.0.1:{BASE+4}/ui   (tokens listed in the planner view under Customers)")
         print("Ctrl+C to stop")
         signal.pause()
     except KeyboardInterrupt:

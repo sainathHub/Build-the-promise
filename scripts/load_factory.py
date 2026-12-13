@@ -10,13 +10,13 @@ import json
 
 import httpx
 
-from engine.config import DEFAULT_URLS
+from engine.config import DEFAULT_URLS, ENGINE_URL
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("bundle")
-    ap.add_argument("--engine", default="http://127.0.0.1:8700")
+    ap.add_argument("--engine", default=ENGINE_URL)
     for k, v in DEFAULT_URLS.items():
         ap.add_argument(f"--{k.replace('_', '-')}", default=v)
     a = ap.parse_args()

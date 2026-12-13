@@ -88,3 +88,40 @@ def word(facts: dict, audience: str, template_text: str) -> tuple[str, str]:
         return text, f"llm:{config.LLM_MODEL}"
     except Exception as e:
         return template_text, f"template (model unavailable: {type(e).__name__})"
+
+
+# ---- offline stand-in for the model (tests and run log; makes no network call) ----------
+class _Resp:
+    def __init__(self, text=None, parsed=None, stop="end_turn"):
+        from types import SimpleNamespace
+        self.content = [SimpleNamespace(type="text", text=text or "")]
+        self.parsed_output, self.stop_reason = parsed, stop
+
+
+class FakeClient:
+    """mode 'agreeable': rewrites politely, keeps every number; reads nothing it disagrees with.
+    mode 'adversarial': rewrites with every number nudged and reads the quantity as 999.
+    mode 'refusing': refuses everything. Used to prove the numbers never come from the model."""
+
+    def __init__(self, mode: str):
+        self.mode = mode
+        self.messages = self
+
+    def parse(self, **kw):
+        if self.mode == "refusing":
+            return _Resp(stop="refusal")
+        q = 999.0 if self.mode == "adversarial" else None
+        return _Resp(parsed=Extraction(product_mention=None, quantity=q, unit=None, requested_date=None, previously_promised_date=None))
+
+    def create(self, **kw):
+        if self.mode == "refusing":
+            return _Resp(stop="refusal")
+        text = kw["messages"][0]["content"]
+        if self.mode == "adversarial":
+            text = re.sub(r"\d+", lambda m: str(int(m.group()) + 1), text)
+        return _Resp(text="Here is where things stand.\n" + text)
+
+
+def use_fake(mode: str | None) -> None:
+    global _client
+    _client = FakeClient(mode) if mode else None

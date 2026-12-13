@@ -1,10 +1,12 @@
 import os
 
+PORT_BASE = int(os.environ.get("PORT_BASE", "8700"))
+ENGINE_URL = os.environ.get("ENGINE_URL", f"http://127.0.0.1:{PORT_BASE}")
 DEFAULT_URLS = {
-    "mailbox": os.environ.get("MAILBOX_URL", "http://127.0.0.1:8701"),
-    "erp": os.environ.get("ERP_URL", "http://127.0.0.1:8702"),
-    "production": os.environ.get("PRODUCTION_URL", "http://127.0.0.1:8703"),
-    "customer_feed": os.environ.get("FEED_URL", "http://127.0.0.1:8704"),
+    "mailbox": os.environ.get("MAILBOX_URL", f"http://127.0.0.1:{PORT_BASE + 1}"),
+    "erp": os.environ.get("ERP_URL", f"http://127.0.0.1:{PORT_BASE + 2}"),
+    "production": os.environ.get("PRODUCTION_URL", f"http://127.0.0.1:{PORT_BASE + 3}"),
+    "customer_feed": os.environ.get("FEED_URL", f"http://127.0.0.1:{PORT_BASE + 4}"),
 }
 FEED_SERVICE_TOKEN = os.environ.get("FEED_SERVICE_TOKEN", "engine-service-token")
 POLL_SECONDS = float(os.environ.get("POLL_SECONDS", "5"))

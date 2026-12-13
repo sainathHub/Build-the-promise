@@ -136,8 +136,10 @@ def set_clock(body: dict = Body(...)):
 @app.post("/admin/llm")
 def set_llm(body: dict = Body(...)):
     import os
+    from engine.interpret import llm
     os.environ["LLM_ENABLED"] = "true" if body.get("enabled") else "false"
-    return {"llm_enabled": config.llm_enabled()}
+    llm.use_fake(body.get("fake"))  # 'agreeable' | 'adversarial' | 'refusing' | None (real API)
+    return {"llm_enabled": config.llm_enabled(), "fake": body.get("fake")}
 
 
 # ---- enquiries and answers ---------------------------------------------------------
@@ -424,6 +426,31 @@ def customer_tokens(factory_id: str):
     """Demo only: the customer-view tokens, so a reviewer can open the customer view."""
     cl = snapmod.clients(factory_id)
     return [{"customer_id": cu["id"], "name": cu["name"], "token": notify.token_for(factory_id, cu["id"])} for cu in cl.erp.customers()]
+
+
+@app.get("/capacity")
+def capacity(factory_id: str, days: int = 21):
+    """What is still free to promise: per line and day, the calendar capacity, what work orders use,
+    what open offers hold, and what is free; per stocked item, what is free now. Changes nothing."""
+    from datetime import timedelta
+    from engine.plan.capacity import line_states
+    from engine.plan.material import MaterialLedger
+    now = clock.now()
+    m = FactoryModel(snapmod.take(factory_id), now)
+    others = holdmod.active_holds(db.conn(), factory_id, now.isoformat(timespec="seconds"))
+    held_cap, held_mat = holdmod.aggregate(others)
+    states = line_states(m, held_cap)
+    end = m.today + timedelta(days=days)
+    lines = {}
+    for line_id, st in states.items():
+        rf = st["reflow"]
+        lines[line_id] = [{"day": d.isoformat(), "capacity": round(rf["capacity"][d], 1), "work_orders": round(rf["capacity"][d] - rf["remaining"][d], 1),
+                           "held": round(held_cap.get(line_id, {}).get(d, 0.0), 1), "free": round(st["free"][d], 1)}
+                          for d in sorted(st["free"]) if d <= end]
+    led = MaterialLedger(m, held_mat)
+    material = {i: {"on_hand": s.get("on_hand", 0), "blocked": s.get("blocked", 0), "reserved": s.get("reserved", 0),
+                    "held": round(held_mat.get(i, 0.0), 3), "free_now": round(led.available_now(i), 3)} for i, s in m.stock.items()}
+    return {"factory_id": factory_id, "as_of": now.isoformat(timespec="seconds"), "open_offers": len(others), "lines": lines, "material": material}
 
 
 from engine import ui  # noqa: E402  (planner view routes)
